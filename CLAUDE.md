@@ -30,7 +30,8 @@ Wenn du als KI-Assistent in diesem Repository arbeitest:
 
 ## Regeln
 
-- Nie direkt auf `main` – immer Branch und Pull Request mit `Closes #Nummer`.
+- Nie direkt auf `main` – immer Branch und Pull Request.
+- Branchname mit der Task-Nummer vom Board, z. B. `t3/55-thema-1-9`. Dann verknüpft sich der PR automatisch mit dem Task, und beim Merge wird der Task geschlossen.
 - Keine Passwörter, Tokens oder Zugangsdaten ins Repo.
 - Der API-Contract zwischen den Services wird nur nach Absprache geändert.
 - Jede neue Datei in `Theorie/` oder `Dokumentation/` wird im Readme verlinkt.
@@ -51,6 +52,8 @@ Neuster Eintrag oben. Format: Datum · Wer · Was · Branch/PR
 
 | Datum | Wer | Was wurde gemacht | Branch / PR |
 |-------|-----|-------------------|-------------|
+| 04.12.2026 | Leon | Board neu aufgebaut: Stories T1, T2, T3 mit Tasks pro Person. PRs verknüpfen sich automatisch über die Task-Nummer im Branchnamen | `ci/61-pflicht-check-verknuepfen` |
+| 04.12.2026 | Leon | Pflicht-Check: „Keine KI verwendet“ entfernt, KI-Nachweis wird nur noch bei Abgaben (Theorie/, Code/) verlangt | `ci/61-pflicht-check-verknuepfen` |
 | 04.12.2026 | Leon | Pflicht-Check: „Keine KI verwendet“ entfernt, KI-Nachweis wird nur noch bei Abgaben (Theorie/, Code/) verlangt | `ci/pflicht-check-ki` |
 | 04.12.2026 | Leon | T3: Auftrag auf 5 Personen aufgeteilt, Gerüst mit allen Unterfragen, Thema 5 und 8 korrigiert, KI-Nachweis T3 | `docs/t3-gruppenabgabe` |
 | 27.11.2026 | Levin | T2: Bild DevOps Lifecycle (liegende Acht, eigene Darstellung mit KI) mit Quelle eingefügt, KI-Nachweis T2 | `docs/t2-bild` |

@@ -41,9 +41,9 @@ Die genauen Anforderungen stehen in den [User Stories](Dokumentation/User_Storie
 Wir arbeiten in **Sprints von einer Woche**. Jeden **Freitag** ist Sprint-Meeting: Rückblick, Retro, Planung des nächsten Sprints.
 
 1. **Aufgabe nehmen:** Auf dem Board eine Karte aus dem aktuellen Sprint in *To Do* nehmen, dich zuweisen (*Assignees*) und auf *In Progress* schieben.
-2. **Branch erstellen:** Nie direkt auf `main` – `main` ist geschützt. Namensregeln stehen in der [Branching-Strategie](Dokumentation/Branching_Strategie.md).
+2. **Branch erstellen:** Nie direkt auf `main` – `main` ist geschützt. Am einfachsten direkt in der Karte: rechts unter *Development* → *Create a branch* → *Checkout locally*. So steht die Task-Nummer automatisch im Branchnamen (z. B. `55-t3-thema-1-und-9`). Von Hand: Nummer in den Namen, z. B. `t3/55-thema-1-9`.
 3. **Arbeiten und committen.**
-4. **Pull Request öffnen:** Im PR `Closes #Nummer` schreiben – dann schliesst sich die Karte beim Merge automatisch. Karte auf *Review* schieben.
+4. **Pull Request öffnen:** `Closes #Nummer` wird automatisch aus dem Branchnamen ergänzt (Action *PR mit Task verknüpfen*). Fehlt die Nummer im Branch, selbst hinschreiben. Beim Merge schliesst sich die Karte dann automatisch. Karte auf *Review* schieben.
 5. **Review:** Jemand anderes schaut den PR an und merged ihn → Karte landet auf *Done*.
 6. **Pflicht in jedem Pull Request** – wird automatisch geprüft, sonst kein Merge:
    - **Zeit loggen** im [Zeitlog](Dokumentation/Zeitlog.md) beim richtigen Tag (pro Task, auf 15 Minuten genau, ca. 160–180 Min. pro Modultag)
