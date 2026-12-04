@@ -15,8 +15,21 @@ Ein Dokument für alle. Pro Modultag sieht man auf einen Blick, wer wie lange wo
 |-------|------|-------|------|-------|------|
 | 27.11.2026 | 165 | 165 | 165 | 165 | 165 |
 | 13.11.2026 | 150 + ? | 150 | 150 | 150 | 150 |
+| 04.12.2026 |  |  |  |  | 145 |
 
 ---
+
+## 04.12.2026
+
+Zusammen gearbeitet: 30 Min. lesen, 20 Min. Pause (nicht gezählt), 15 Min. Daily, 9:30–11:20 Arbeit, 10 Min. Retro.
+
+| Wer | Task | Minuten | Was |
+|-----|------|---------|-----|
+| Leon | Meeting | 10 | (usfülle) |
+| Leart | Meeting | 10 | (usfülle) |
+| Ajna | Meeting | 10 | (usfülle) |
+| Levin | Meeting | 10 | (usfülle) |
+| Rana | Meeting | 10 | (usfülle) |
 
 ## 27.11.2026
 
