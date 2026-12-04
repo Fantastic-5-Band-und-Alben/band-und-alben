@@ -6,9 +6,14 @@
 
 ## Pflicht – wird automatisch geprüft
 
-- [ ] Zeit geloggt im `Dokumentation/Zeitlog.md`
-- [ ] Eintrag im Projektlog `CLAUDE.md`
+- [ ] „Was wurde gemacht?“ ausgefüllt
 - [ ] Bei einer Abgabe (`Theorie/` oder `Code/`): Eintrag im `Dokumentation/KI-Nachweis.md`
+
+## Nicht vergessen
+
+- [ ] Zeit im `Dokumentation/Zeitlog.md` eingetragen
+
+<!-- Nur ein Tippfehler oder eine ganz kleine Änderung? Label kleine-änderung setzen, dann lässt der Check den PR durch. -->
 
 ## Sonst
 

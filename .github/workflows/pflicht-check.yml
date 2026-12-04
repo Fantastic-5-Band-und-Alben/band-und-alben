@@ -1,14 +1,19 @@
 name: Pflicht-Check
 
-# Jeder Pull Request muss Zeitlog, Projektlog (CLAUDE.md) und KI-Nachweis nachführen.
-# Der KI-Nachweis wird nur verlangt, wenn eine Abgabe geändert wird (Theorie/ oder Code/).
+# Geprüft wird:
+# - "Was wurde gemacht?" im PR ist ausgefüllt (das ist unser Projektlog)
+# - KI-Nachweis, wenn der PR eine Abgabe ändert (Theorie/ oder Code/)
+# Der Zeitlog wird nicht geprüft, der PR bekommt nur eine Erinnerung.
+# Mit dem Label "kleine-änderung" lässt der Check den PR durch (z. B. Tippfehler).
 
 on:
   pull_request:
-    types: [opened, edited, synchronize, reopened]
+    types: [opened, edited, synchronize, reopened, labeled, unlabeled]
 
 permissions:
   contents: read
+  pull-requests: write
+  issues: write
 
 jobs:
   pflicht:
@@ -19,24 +24,29 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Zeitlog, Projektlog und KI-Nachweis prüfen
+      - name: Beschreibung und KI-Nachweis prüfen
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
           HEAD: ${{ github.event.pull_request.head.sha }}
           BODY: ${{ github.event.pull_request.body }}
+          KLEIN: ${{ contains(github.event.pull_request.labels.*.name, 'kleine-änderung') }}
         run: |
+          if [ "$KLEIN" = "true" ]; then
+            echo "::notice::Label kleine-änderung gesetzt, der Check wird übersprungen."
+            exit 0
+          fi
+
           files=$(git diff --name-only "$BASE...$HEAD")
           echo "Geänderte Dateien:"
           echo "$files"
           fehler=0
 
-          if ! echo "$files" | grep -qx 'Dokumentation/Zeitlog.md'; then
-            echo "::error::Zeitlog fehlt: Trag deine Zeit in Dokumentation/Zeitlog.md ein."
-            fehler=1
-          fi
-
-          if ! echo "$files" | grep -qx 'CLAUDE.md'; then
-            echo "::error::Projektlog fehlt: Schreib in CLAUDE.md kurz, was gemacht wurde."
+          # Projektlog: Text unter "## Was wurde gemacht?", ohne Kommentare und Platzhalter
+          text=$(printf '%s\n' "$BODY" | tr -d '\r' \
+            | awk '/^## /{on=($0 ~ /^## Was wurde gemacht/); next} on' \
+            | sed 's/<!--.*-->//g; s/…//g' | tr -d '[:space:]')
+          if [ ${#text} -lt 15 ]; then
+            echo "::error::Beschreibung fehlt: Schreib im PR unter „Was wurde gemacht?“ kurz, was du gemacht hast. Das ist unser Projektlog."
             fehler=1
           fi
 
@@ -45,5 +55,25 @@ jobs:
             fehler=1
           fi
 
-          if [ "$fehler" -eq 0 ]; then echo "Alles nachgeführt."; fi
+          if [ "$fehler" -eq 0 ]; then echo "Alles da."; fi
           exit $fehler
+
+      - name: Erinnerung Zeitlog
+        if: always() && (github.event.action == 'opened' || github.event.action == 'synchronize')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+          PR: ${{ github.event.pull_request.number }}
+          REPO: ${{ github.repository }}
+        run: |
+          if git diff --name-only "$BASE...$HEAD" | grep -qx 'Dokumentation/Zeitlog.md'; then
+            echo "Zeitlog ist im PR."
+            exit 0
+          fi
+          echo "::warning::Erinnerung: Zeit im Zeitlog eintragen."
+          if gh api "repos/$REPO/issues/$PR/comments" --jq '.[].body' | grep -q 'zeitlog-erinnerung'; then
+            exit 0
+          fi
+          gh api "repos/$REPO/issues/$PR/comments" -f body="<!-- zeitlog-erinnerung -->
+          ⏱️ Erinnerung: Hast du deine Zeit im [Zeitlog](https://github.com/$REPO/blob/main/Dokumentation/Zeitlog.md) eingetragen? Das wird nicht geprüft, gehört aber zu jeder Arbeit." > /dev/null
