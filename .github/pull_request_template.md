@@ -8,10 +8,7 @@ Closes #…
 
 - [ ] Zeit geloggt im `Dokumentation/Zeitlog.md`
 - [ ] Eintrag im Projektlog `CLAUDE.md`
-- [ ] KI-Nutzung im `Dokumentation/KI-Nachweis.md` eingetragen
-- [ ] Keine KI verwendet
-
-(Eins von beiden: KI-Nachweis **oder** „Keine KI verwendet“ ankreuzen.)
+- [ ] Bei einer Abgabe (`Theorie/` oder `Code/`): Eintrag im `Dokumentation/KI-Nachweis.md`
 
 ## Sonst
 

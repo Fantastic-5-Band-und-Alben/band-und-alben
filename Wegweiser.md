@@ -48,7 +48,7 @@ Wir arbeiten in **Sprints von einer Woche**. Jeden **Freitag** ist Sprint-Meetin
 6. **Pflicht in jedem Pull Request** – wird automatisch geprüft, sonst kein Merge:
    - **Zeit loggen** im [Zeitlog](Dokumentation/Zeitlog.md) beim richtigen Tag (pro Task, auf 15 Minuten genau, ca. 160–180 Min. pro Modultag)
    - **Projektlog:** eine Zeile ins [`CLAUDE.md`](CLAUDE.md), was du gemacht hast
-   - **KI:** Eintrag der Abgabe im [KI-Nachweis](Dokumentation/KI-Nachweis.md) ergänzen – oder im PR „Keine KI verwendet“ ankreuzen
+   - **KI:** Bei einer Abgabe (`Theorie/` oder `Code/`) den Eintrag im [KI-Nachweis](Dokumentation/KI-Nachweis.md) ergänzen – auch ohne KI („keine KI verwendet“)
 
 ## Wer macht was?
 

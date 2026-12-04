@@ -1,7 +1,7 @@
 name: Pflicht-Check
 
 # Jeder Pull Request muss Zeitlog, Projektlog (CLAUDE.md) und KI-Nachweis nachführen.
-# Ohne KI-Nutzung reicht es, im PR "Keine KI verwendet" anzukreuzen.
+# Der KI-Nachweis wird nur verlangt, wenn eine Abgabe geändert wird (Theorie/ oder Code/).
 
 on:
   pull_request:
@@ -40,8 +40,8 @@ jobs:
             fehler=1
           fi
 
-          if ! echo "$files" | grep -qx 'Dokumentation/KI-Nachweis.md' && ! printf '%s' "$BODY" | grep -qiE '\[x\] *Keine KI verwendet'; then
-            echo "::error::KI-Nachweis fehlt: KI-Nutzung in Dokumentation/KI-Nachweis.md eintragen oder im PR 'Keine KI verwendet' ankreuzen."
+          if echo "$files" | grep -qE '^(Theorie|Code)/' && ! echo "$files" | grep -qx 'Dokumentation/KI-Nachweis.md'; then
+            echo "::error::KI-Nachweis fehlt: Dieser PR ändert eine Abgabe (Theorie/ oder Code/). Trag den Eintrag der Abgabe in Dokumentation/KI-Nachweis.md ein, auch wenn keine KI verwendet wurde."
             fehler=1
           fi
 

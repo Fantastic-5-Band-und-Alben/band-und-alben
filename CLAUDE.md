@@ -16,7 +16,7 @@ Jeder Pull Request wird automatisch geprüft (`Pflicht-Check`). Ohne diese drei 
 
 1. **Zeitlog:** Zeit pro Task im gemeinsamen [Zeitlog](Dokumentation/Zeitlog.md) beim richtigen Tag (auf 15 Minuten genau).
 2. **Projektlog:** Eine Zeile unten im Log dieser Datei – was wurde gemacht.
-3. **KI-Nachweis:** Mit KI den Eintrag der Abgabe in `Dokumentation/KI-Nachweis.md` ergänzen (offizielles Template). Ohne KI im PR „Keine KI verwendet“ ankreuzen.
+3. **KI-Nachweis:** Wenn der PR eine Abgabe ändert (`Theorie/` oder `Code/`), den Eintrag der Abgabe in `Dokumentation/KI-Nachweis.md` ergänzen (offizielles Template). Ohne KI dort „keine KI verwendet“ eintragen.
 
 ## Für KI-Tools in diesem Repository
 
@@ -51,6 +51,7 @@ Neuster Eintrag oben. Format: Datum · Wer · Was · Branch/PR
 
 | Datum | Wer | Was wurde gemacht | Branch / PR |
 |-------|-----|-------------------|-------------|
+| 04.12.2026 | Leon | Pflicht-Check: „Keine KI verwendet“ entfernt, KI-Nachweis wird nur noch bei Abgaben (Theorie/, Code/) verlangt | `ci/pflicht-check-ki` |
 | 04.12.2026 | Leon | T3: Auftrag auf 5 Personen aufgeteilt, Gerüst mit allen Unterfragen, Thema 5 und 8 korrigiert, KI-Nachweis T3 | `docs/t3-gruppenabgabe` |
 | 27.11.2026 | Levin | T2: Bild DevOps Lifecycle (liegende Acht, eigene Darstellung mit KI) mit Quelle eingefügt, KI-Nachweis T2 | `docs/t2-bild` |
 | 27.11.2026 | Leon | Zeitlog 27.11. für alle und Retro in D3 eingetragen | `t1/culture-automation-leon` |
