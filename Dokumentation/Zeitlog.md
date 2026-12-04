@@ -32,6 +32,7 @@ Zusammen gearbeitet: 30 Min. lesen, 20 Min. Pause (nicht gezählt), 15 Min. Dail
 | Ajna | Meeting | 10 | (usfülle) |
 | Levin | Meeting | 10 | (usfülle) |
 | Rana | Meeting | 10 | (usfülle) |
+| Leon | #62 | 30 | Veralteten PR #31 aufgeräumt: API-Contract-Gerüst und User Stories übernommen, Merge-Strategie in D2 |
 
 ## 27.11.2026
 
