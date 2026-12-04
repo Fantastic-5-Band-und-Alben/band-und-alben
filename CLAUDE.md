@@ -52,6 +52,7 @@ Neuster Eintrag oben. Format: Datum · Wer · Was · Branch/PR
 | Datum | Wer | Was wurde gemacht | Branch / PR |
 |-------|-----|-------------------|-------------|
 | 04.12.2026 | Leon | Aus dem veralteten PR #31 übernommen: API-Contract-Gerüst und User Stories mit den P2-Vorgaben. PR #31 geschlossen | `p2/62-stories-contract` |
+| 04.12.2026 | Leon | T3: Auftrag auf 5 Personen aufgeteilt, Gerüst mit allen Unterfragen, Thema 5 und 8 korrigiert, KI-Nachweis T3 | `docs/t3-gruppenabgabe` |
 | 27.11.2026 | Levin | T2: Bild DevOps Lifecycle (liegende Acht, eigene Darstellung mit KI) mit Quelle eingefügt, KI-Nachweis T2 | `docs/t2-bild` |
 | 27.11.2026 | Leon | Zeitlog 27.11. für alle und Retro in D3 eingetragen | `t1/culture-automation-leon` |
 | 27.11.2026 | Leon | T1: Teile von Leon, Levin, Rana und Leart zusammengeführt. D3: Ablauf eines Freitags und Daily-Protokoll, Regel „Texte von Hand, KI nur für Grammatik“ | `t1/culture-automation-leon` |

@@ -13,9 +13,9 @@ Ein Dokument für alle. Pro Modultag sieht man auf einen Blick, wer wie lange wo
 
 | Datum | Leon | Leart | Ajna | Levin | Rana |
 |-------|------|-------|------|-------|------|
+| 04.12.2026 | 210 |  |  |  | 145 |
 | 27.11.2026 | 165 | 165 | 165 | 165 | 165 |
 | 13.11.2026 | 150 + ? | 150 | 150 | 150 | 150 |
-| 04.12.2026 |  |  |  |  | 145 |
 
 ---
 
@@ -25,7 +25,9 @@ Zusammen gearbeitet: 30 Min. lesen, 20 Min. Pause (nicht gezählt), 15 Min. Dail
 
 | Wer | Task | Minuten | Was |
 |-----|------|---------|-----|
-| Leon | Meeting | 10 | (usfülle) |
+| Leon | Meeting | 15 | Daily + Retro |
+| Leon | #13 | 145 | T3: Auftrag aufgeteilt, Gerüst fürs Team, Thema 5 und 8 geschrieben |
+| Leon | Nacharbeitungen des t3 auftrages | 60 | als PO musste ich nachträglich noch sachen checken um dem Team mitzuteilen fals was fehlt. |
 | Leart | Meeting | 10 | (usfülle) |
 | Ajna | Meeting | 10 | (usfülle) |
 | Levin | Meeting | 10 | (usfülle) |

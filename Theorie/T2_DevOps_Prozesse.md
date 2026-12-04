@@ -1,6 +1,6 @@
 # T2 – DevOps-Prozesse
 
-_Bearbeitet von: Ajna (Teil 1–3), Leart · Abgabe: Woche 2 (FG1)_
+_Bearbeitet von: Ajna (Teil 1–3), Leart (Ergänzungen in Teil 1 und 3, Teil 4, Transfer) · Abgabe: Woche 2 (FG1)_
 
 > Von Hand geschrieben. Grammatik und Satzstellung hat danach Claude (KI) überarbeitet. Bei jedem Abschnitt steht, wer ihn geschrieben hat.
 
@@ -23,6 +23,10 @@ Der Software Development Life Cycle (SDLC) beschreibt den gesamten Lebenszyklus 
 | 7. Wartung (Maintenance)          | Fehler beheben, Updates durchführen und die Software weiterentwickeln.     |
 
 Je nach Modell können die Phasen unterschiedlich benannt, wiederholt oder parallel durchgeführt werden. Am Ende des Lebenszyklus kann die Software auch ausser Betrieb genommen werden.
+
+_Ergänzung von Leart_
+
+Je nach Quelle sind die Phasen etwas anders. Splunk beginnt mit dem Sammeln und Analysieren der Anforderungen und endet mit Überwachung und Wartung. JFrog nennt zusätzlich die Idee am Anfang und die Ausserbetriebnahme am Ende. Die Phasen wiederholen sich oft, sobald an einer neuen Version gearbeitet wird.
 
 ### Wie wird der SDLC in einem Projekt angewendet und gesteuert?
 
@@ -104,19 +108,62 @@ Das Ziel von DevOps ist es, Software schneller und zuverlässiger bereitzustelle
 
 **Merksatz:** Der SDLC beschreibt, welche Phasen eine Software während ihres Lebenszyklus durchläuft. DevOps beschreibt, wie Entwicklung und Betrieb diese Phasen gemeinsam, kontinuierlich und möglichst automatisiert umsetzen. DevOps ersetzt den SDLC nicht, sondern ergänzt ihn.
 
+### Weitere Unterschiede
+
+_Ergänzung von Leart_
+
+Der SDLC ist der ganze Weg einer Software, von der Idee über die Entwicklung bis zur Ausserbetriebnahme. Klassisch läuft er in Phasen ab, eine nach der anderen. DevOps ist eher eine Arbeitsweise, die Entwicklung und Betrieb zusammenbringt, damit man schneller und trotzdem in guter Qualität ausliefert.
+
+- **Ansatz:** Der SDLC hat feste Phasen. DevOps ist eine Sammlung von Praktiken und Tools, die direkt in den Arbeitsablauf eingebaut werden.
+- **Teams:** Beim klassischen SDLC arbeiten Spezialisten-Teams, und die Arbeit wird von Team zu Team weitergegeben. Bei DevOps liefern funktionsübergreifende Teams die Software selbst aus.
+- **Ziel:** Der SDLC will eine geordnete Entwicklung und Wartung. DevOps will Tempo, Zusammenarbeit und ständige Verbesserung.
+- **Auswirkung:** Es gibt weniger Übergaben und weniger Wartezeit. Octopus nennt häufigere Releases, bessere Qualität und weniger manuelle Fehler.
+
 ## 4. Was ist ein MVP und welche Bedeutung hat es im DevOps Lifecycle?
 
-…
+_Geschrieben von Leart_
+
+Ein MVP ist die erste, bewusst kleine Version eines Produkts. Es geht dabei weniger um das Produkt selbst als ums Lernen. Man baut nicht alles auf Verdacht, sondern testet früh, ob die Idee überhaupt ankommt.
+
+- **Definition:** Ein MVP hat gerade genug Funktionen, damit frühe Kunden es nutzen und Feedback geben können.
+- **Kernmerkmal:** Es enthält nur die Kernfunktionen, die frühe Anwender zufriedenstellen und die Idee im Markt prüfen.
+- **Zweck:** Man testet eine Annahme mit wenig Aufwand, lernt schneller und verschwendet weniger Entwicklungszeit.
+- **Iterativ:** Ein MVP ist kein halbes Produkt, sondern ein Prozess, der sich wiederholt. Man veröffentlicht eine Basisversion, wertet das Feedback aus und verbessert in kleinen Schritten.
+
+Das passt gut zu DevOps. Über die Pipeline kommt der MVP schnell zu den Nutzern, Monitoring und Rückmeldungen zeigen, was funktioniert, und das Ergebnis fliesst in die nächste Runde. Wie genau das zu den einzelnen Phasen des DevOps Lifecycle passt, ist meine eigene Überlegung. Dafür brauche ich noch eine Quelle.
+
+### MVP im Projekt Band und Alben
+
+- **Unser MVP:** Nur das Nötigste, zum Beispiel eine Band mit Namen anlegen und in einer Liste anzeigen. Alben, Suche und Design kommen später.
+- **Was wir damit lernen:** Ob die Grundidee funktioniert, ob die Technik passt und ob das Team gut zusammenarbeitet, bevor wir viel Zeit in Details stecken.
+- **Feedbackschleife:** Wir deployen den MVP früh, holen Rückmeldungen vom Team und von der Lehrperson ein, bauen die nächste kleine Funktion und wiederholen das.
 
 ## Transfer in unser Projekt
 
-…
+_Geschrieben von Leart_
+
+Bei T2 gibt es keine Fallstudie, deshalb übertrage ich es auf unser Projekt.
+
+- **Als klassischer SDLC:** Wir würden zuerst alle Anforderungen für Bands und Alben festlegen, dann alles entwerfen, alles programmieren, am Ende alles testen und einmal deployen. Fehler und Missverständnisse würden wir erst ganz am Schluss merken.
+- **Mit DevOps:** Wir bauen kleine Teile, zum Beispiel erst Bands anlegen und anzeigen, danach die Alben. Jede Änderung geht über eine Pipeline mit automatischen Tests und wird früh deployt. Wir sehen sofort, ob etwas kaputt ist, und passen im nächsten Schritt an.
+- **Auswirkung:** Wir haben weniger Risiko am Ende, weil Fehler früh auffallen, und im Team gibt es weniger Übergaben, weil alle am gleichen Stand arbeiten.
 
 ## Quellen
 
-Mehrere Quellen pro Thema.
+**SDLC**
+- https://www.atlassian.com/de/agile/software-development/sdlc
+- https://splunk.com/de_de/data-insider/software-development-lifecycle.html
+- https://jfrog.com/de/devops-tools/article/was-ist-der-software-lebenszyklus/
 
-- …
+**DevOps Lifecycle und Vergleich mit dem SDLC**
+- https://www.ibm.com/think/topics/devops-lifecycle (Grundlage für das Bild)
+- https://octopus.com/blog/devops-versus-sdlc
+- https://www.positioniseverything.net/use-sdlc-for-control-devops-for-speed-a-team-guide/
+- https://dev.to/pratik_nalawade/sdlc-agile-vs-devops-47a2
+
+**MVP**
+- https://www.atlassian.com/agile/product-management/minimum-viable-product
+- https://www.techopedia.com/definition/27809/minimum-viable-product-mvp
 
 ## KI-Nachweis
 

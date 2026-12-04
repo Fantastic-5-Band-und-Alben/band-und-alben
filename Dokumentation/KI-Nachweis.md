@@ -12,7 +12,7 @@ Das ist die **einzige Datei** für unsere KI-Nutzung. Ein separates Prompt-Log g
 | P1 Infrastruktur | Ja | [P1](#p1--projekt-setup-und-infrastruktur) |
 | T1 DevOps-Kultur | Ja | [T1](#t1--devops-kultur) |
 | T2 DevOps-Prozesse | Ja | [T2](#t2--devops-prozesse) |
-| T3 Continuous Integration | | |
+| T3 Continuous Integration | Ja | [T3](#t3--continuous-integration) |
 | P2 Applikation v1 | | |
 | P3 / P3b CI und Artefakte | | |
 | T4 Continuous Deployment | | |
@@ -159,6 +159,43 @@ _Eintrag von Levin (Bild). Ajna Text
 - Prüfung durch Quelle: Die korrigierte Dokumentation erneut durchgelesen und mit den Lernzielen abgeglichen.
 - Resultat der Prüfung: Alle Lernziele werden in der Dokumentation behandelt.
 - Korrekturen nach der Prüfung: Einzelne Formulierungen angepasst und verständlicher gestaltet.
+
+---
+
+## T3 – Continuous Integration
+
+_Eintrag von Leon (Thema 5 und 8). Die anderen ergänzen ihren Teil, falls sie KI nutzen._
+
+### KI-Nachweis
+
+- Auftrag: T3 Continuous Integration, Thema 5 (Commits und Branches mit User Stories verknüpfen) und Thema 8 (Mono- und Multirepo bei Microservices)
+- KI-Tool: Claude Code
+- Zweck der Nutzung: Auftrag aufs Team aufteilen, Gerüst für das Dokument, mich mit Fragen durch meine zwei Themen führen, meine Antworten reviewen
+- Eigener Startplan ohne KI: Eigene Erfahrung aus dem Betrieb (Azure DevOps, Umbau von Multirepo zu Monorepo), unser Entscheid für ein Monorepo
+
+### KI-Nutzung
+
+- Promptauszug oder Kurzfassung: „Frag mich zu Thema 5 und 8 ab.“ Danach: „Hier meine Antworten, bau sie ein und sag mir, was fehlt.“
+- Wichtigste KI-Antwort: Bei Thema 5 fehlten Quellen.
+
+
+### Validierung
+
+- Prüfung durch Tests, Logs, Pipeline, Review, Screenshot oder Quelle: GitHub-Doku zu „Linking a pull request to an issue“ und zu den Closing Keywords gelesen, Thoughtworks-Artikel zu Monorepo vs. Multirepo, Abgleich mit der Erfahrung aus dem Betrieb
+- Resultat der Prüfung: Die GitHub-Doku bestätigt, dass `Closes #Nummer` das Issue beim Merge automatisch schliesst.
+- Korrekturen nach der Prüfung: Aussage zu Merge-Konflikten im Monorepo korrigiert
+
+### Eigenleistung
+
+- Was habe ich selbst entschieden? Beispiele aus dem Betrieb (vergessene Infrastruktur beim Release, Umbau zum Monorepo wegen KI), Vorliebe für Nummern im Branchnamen, Begründung für unser Monorepo meine texte alle selbst geschrieben in meinen Worten. ( KI korrektur der Satzstellung und Rechtschreibung)
+
+
+### Reflexion
+
+- Wo hat KI geholfen? Beim Finden von Lücken und beim Strukturieren
+- Was habe ich durch den KI-Einsatz fachlich gelernt? Das nächste mal vorher checken ob quellen drin sind dann sparr ich mir ein commit.
+
+
 
 ---
 
