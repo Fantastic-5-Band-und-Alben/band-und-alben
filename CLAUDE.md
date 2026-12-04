@@ -54,7 +54,6 @@ Neuster Eintrag oben. Format: Datum · Wer · Was · Branch/PR
 |-------|-----|-------------------|-------------|
 | 04.12.2026 | Leon | Board neu aufgebaut: Stories T1, T2, T3 mit Tasks pro Person. PRs verknüpfen sich automatisch über die Task-Nummer im Branchnamen | `ci/61-pflicht-check-verknuepfen` |
 | 04.12.2026 | Leon | Pflicht-Check: „Keine KI verwendet“ entfernt, KI-Nachweis wird nur noch bei Abgaben (Theorie/, Code/) verlangt | `ci/61-pflicht-check-verknuepfen` |
-| 04.12.2026 | Leon | Pflicht-Check: „Keine KI verwendet“ entfernt, KI-Nachweis wird nur noch bei Abgaben (Theorie/, Code/) verlangt | `ci/pflicht-check-ki` |
 | 04.12.2026 | Leon | T3: Auftrag auf 5 Personen aufgeteilt, Gerüst mit allen Unterfragen, Thema 5 und 8 korrigiert, KI-Nachweis T3 | `docs/t3-gruppenabgabe` |
 | 27.11.2026 | Levin | T2: Bild DevOps Lifecycle (liegende Acht, eigene Darstellung mit KI) mit Quelle eingefügt, KI-Nachweis T2 | `docs/t2-bild` |
 | 27.11.2026 | Leon | Zeitlog 27.11. für alle und Retro in D3 eingetragen | `t1/culture-automation-leon` |
