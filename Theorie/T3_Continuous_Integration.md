@@ -1,12 +1,27 @@
 # T3 – Continuous Integration
 
-_Bearbeitet von: … · Abgabe: Woche 3 (Lerncheck CI und Branching)_
+_Bearbeitet von: Ajna (1, 9), Rana (2, 7), Levin (3), Leart (4, 6), Leon (5, 8) · Abgabe: Woche 3 (Lerncheck CI und Branching)_
 
-## 1. Was ist Continuous Integration und wie wird es umgesetzt?
+> **So füllen wir das aus:** Jede Person schreibt nur unter ihr eigenes Thema, auf einem eigenen Branch, mit einem PR. Die Fragen in Kursiv stammen aus dem Auftrag. Sie müssen alle beantwortet werden. Pro Thema mindestens 2–3 Quellen, ganze Sätze, ein Beispiel oder Vergleich und der Bezug zu unserem Projekt (P3/P3b). 
+
+## 1. Was ist Continuous Integration (CI) und wie wird es umgesetzt?
+
+_Geschrieben von Ajna_
+
+_- Welche Bedeutung hat Continuous Integration im Softwareentwicklungsprozess?_
+_- Welche technischen Prozesse und Werkzeuge ermöglichen eine erfolgreiche Implementierung von CI?_
+_- Welche Rolle spielt CI in der Automatisierung und Zusammenarbeit in Teams?_
 
 …
 
-## 2. Vor- und Nachteile von CI
+**Bei uns im Projekt:** …
+
+**Quellen:**
+- …
+
+## 2. Was sind die Vor- und Nachteile von CI?
+
+_Geschrieben von Rana_
 
 Continuous Integration (CI) ermöglicht es, Codeänderungen regelmässig zusammenzuführen und automatisiert zu überprüfen. Dadurch können Fehler frühzeitig erkannt werden.
 
@@ -54,25 +69,94 @@ Dabei vergleichen wir die Laufzeit, Stabilität, Korrektheit und Nachvollziehbar
 - [Martin Fowler – Continuous Integration](https://www.martinfowler.com/articles/continuousIntegration.html)
 - [Atlassian – Continuous Integration](https://www.atlassian.com/continuous-delivery/continuous-integration)
 
----
-
 ## 3. Was ist Continuous Testing und wie wird es umgesetzt?
 
-…
+_Geschrieben von Levin_
 
-## 4. Branching-Strategien (inkl. Trunk Based)
-
-…
-
-## 5. Commits und Branches mit User Stories verknüpfen
+_- Wie unterscheidet sich Continuous Testing von traditionellen Testmethoden?_
+_- Welche Rolle spielt Continuous Testing im Entwicklungszyklus?_
+_- Welche Arten von Tests werden dabei typischerweise automatisiert, und wie wird ihre Effektivität sichergestellt?_
 
 …
 
-## 6. Merge-Strategien
+**Bei uns im Projekt:** …
+
+**Quellen:**
+- …
+
+## 4. Was ist eine Branching-Strategie und welches sind die bekanntesten Ansätze?
+
+_Geschrieben von Leart_
+
+_- Trunk Based Development speziell in den Vergleich aufnehmen._
+_- Warum sind Branching-Strategien für die Versionskontrolle wichtig?_
+_- Wie beeinflussen unterschiedliche Strategien die Code-Organisation und den Arbeitsfluss in Teams?_
+_- Welche Branching-Strategien werden häufig verwendet, und worin unterscheiden sie sich?_
 
 …
 
-## 7. Semantic Versioning
+**Bei uns im Projekt:** …
+
+**Quellen:**
+- …
+
+## 5. Wie kann man Commits und Branches mit User Stories verknüpfen?
+
+_Geschrieben von Leon, nach einem Review durch Claude (KI) ergänzt_
+
+### Warum verknüpfen?
+
+Das Verknüpfen ist für alle im Team wichtig. Der PO sieht direkt in der User Story, welche Branches, Commits und Pull Requests dazugehören, und auch, welche Tasks mit der Story verbunden sind. Dadurch bekommt er ein besseres Gefühl dafür, wie weit der Auftrag ist.
+
+Auch für die Entwickler hilft es. Ein Beispiel: Ich habe in einer Woche fünf Aufgaben gleichzeitig und muss bei einer auf das Code Review eines Arbeitskollegen warten. Also fange ich mit der nächsten an. Wenn ich zurückkomme, sehe ich dank der Verknüpfung sofort, welche Pull Requests alle zu dieser Story gehören. So vergesse ich beim Deployen nichts. Ausserdem hilft es später bei der Fehlersuche, weil man nachvollziehen kann, warum etwas geändert wurde.
+
+### Was passiert, wenn man es nicht macht?
+
+Dann geht schnell etwas unter. Mir ist das selbst einmal passiert: Ich habe ein komplett neues Feature eingebaut und dabei Frontend und Backend veröffentlicht, aber die Infrastruktur (Bicep) vergessen. Auf Prod sah alles gut aus, aber die neuen Endpoints haben nicht funktioniert. Wenn so etwas zu lange live ist, kann das grossen Schaden anrichten. Wären alle Teile an derselben Story verknüpft gewesen, hätte ich gesehen, dass ein Teil fehlt.
+
+### Namenskonventionen
+
+Ich kenne vor allem zwei Arten:
+
+| Art | Beispiel | Vorteil |
+|-----|----------|---------|
+| Typ und Beschreibung im Branchnamen | `feature/15-band-erfassen` | Man sieht sofort, worum es geht |
+| Nummer im Vordergrund | `#0012/issue` (davon gibt es mehrere Varianten) | Lässt sich gut verfolgen |
+
+Ich persönlich mag die Variante mit der Nummer lieber, weil man sie gut tracken kann. Einem Arbeitskollegen kann ich zum Beispiel einfach die Nummer schicken.
+
+### Wie Tools das unterstützen
+
+- **GitHub (`Closes #15` im Pull Request):** GitHub verknüpft den Pull Request direkt mit der Aufgabe #15. Sobald der Code gemergt wird, schliesst GitHub das Issue automatisch. Man muss es also nicht mehr von Hand schliessen.
+- **Azure DevOps (`AB#1234` im Commit oder direkt im PR verknüpfen):** Das verknüpft die Code-Änderungen mit dem passenden Ticket auf dem Board. So sieht das ganze Team im Ticket, was genau programmiert wurde, und beim Abschliessen des PRs wandert die Aufgabe meist automatisch auf „Done“.
+
+In meiner Firma geht alles von der User Story aus. Dort werden die Tasks erstellt, und die Commits und Pull Requests werden mit ihr verknüpft. So ist passend zur Auftragserklärung alles miteinander verbunden.
+
+**Bei uns im Projekt:** Wir bauen das ähnlich auf wie in meiner Firma. Wir arbeiten mit dem Kanban-Board in GitHub, und Pull Requests und Tasks werden mit den Issues verbunden, sodass alles auf dem Board sichtbar ist.
+
+**Quellen:**
+- GitHub Docs, Linking a pull request to an issue: https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue
+- GitHub Docs, Using keywords in issues and pull requests (Closing Keywords): https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/using-keywords-in-issues-and-pull-requests
+- Eigene Erfahrung aus dem Betrieb
+
+## 6. Welche Merge-Strategien gibt es und wann werden sie verwendet?
+
+_Geschrieben von Leart_
+
+_- Welche Ansätze gibt es, um Änderungen aus einem Branch in einen anderen zu integrieren?_
+_- Wie beeinflussen unterschiedliche Merge-Strategien die Historie und die Nachvollziehbarkeit von Änderungen?_
+_- Unter welchen Umständen wird welche Strategie bevorzugt?_
+
+…
+
+**Bei uns im Projekt:** …
+
+**Quellen:**
+- …
+
+## 7. Was ist Semantic Versioning und wie wird es eingesetzt?
+
+_Geschrieben von Rana_
 
 ### Wie hilft Semantic Versioning bei der Verwaltung von Software-Versionen?
 
@@ -124,23 +208,55 @@ Dadurch können wir beim Deployment gezielt eine bestimmte Version verwenden. So
 - [Semantic Versioning 2.0.0 – Offizielle Spezifikation](https://semver.org/lang/de/)
 - [npm Docs – About Semantic Versioning](https://docs.npmjs.com/about-semantic-versioning/)
 
+## 8. Mono- und Multirepo im Kontext von Microservices
 
-## Weitere Themen aus dem Auftrag
+_Geschrieben von Leon, nach einem Review durch Claude (KI) ergänzt_
 
-_Mono- vs. Multirepo bei Microservices, Artefakt-Repositories – siehe Auftrag T3._
+### Was ist der Unterschied?
+
+Bei einem **Monorepo** liegt alles in einem einzigen Repository: Frontend, Backend und Infrastruktur (zum Beispiel Bicep). Es ist sozusagen der ganze Körper an einem Ort. Bei einem **Multirepo** ist alles getrennt: ein Repo fürs Frontend, eins fürs Backend und so weiter.
+
+Bei Microservices heisst das in unserem Beispiel: Im Monorepo liegen beide Services (Band-Service und Album-Service) in einem Repo, im Multirepo hat jeder Service sein eigenes Repo.
+
+### Vor- und Nachteile
+
+| | Monorepo | Multirepo |
+|---|---|---|
+| **Vorteile** | Der Start geht schneller. Testen ist viel angenehmer. KI-Tools sehen alles auf einen Blick statt nur Bruchstücke. Das Deployment wird einfacher. | Services können einzeln veröffentlicht werden. Jeder Service kann eigene Versionsnummern haben. Zugriffsrechte lassen sich pro Repo genau festlegen. Die Pipelines bleiben klein und schnell, weil immer nur dieser eine Service gebaut wird. |
+| **Nachteile** | Alles muss durch dieselbe Pipeline und dieselben Regeln, und oft baut das System alles neu, obwohl sich nur ein Service geändert hat. Manchmal muss man auf Arbeitskollegen warten. | Am Anfang muss man viel mehr Zeit investieren. |
+
+Merge-Konflikte liegen übrigens nicht am Monorepo. Sie passieren einfach, wenn zwei Leute gleichzeitig an der gleichen Datei arbeiten.
+
+### Skalierbarkeit und Zusammenarbeit
+
+Wenn ein Monorepo riesig wird und immer mehr Leute gleichzeitig daran arbeiten, wird alles träge: Das Herunterladen dauert ewig, die Builds werden langsam, und alle stehen sich bei Änderungen gegenseitig auf den Füssen. Multirepos kommen mit vielen Teams oft besser klar, weil jedes Team sein eigenes, kleines Repo hat und unabhängig arbeiten kann, ohne auf andere warten zu müssen.
+
+### Erfahrung aus meiner Firma
+
+Bei uns war es früher ein Multirepo. Wegen KI wurde es zu einem Monorepo umgebaut. Seitdem erledigen wir unsere Arbeit viel schneller, weil wir der KI mehr Kontext geben können.
+
+**Bei uns im Projekt:** Wir haben uns für ein Monorepo entschieden (`Code/band-service` und `Code/album-service` im selben Repository). So können wir das Testen vereinfachen und alles in einem Repo managen. Das macht die Arbeit am Anfang einfacher, auch für die Lehrperson. Bei einem Multirepo hätten wir am Anfang viel mehr Zeit investieren müssen, die wir nicht haben. Für die Zusammenarbeit ändert sich bei uns nicht viel. Am Anfang kann es schwierig werden, weil vieles neu ist und jeder seine Änderungen reinmergen will. Das kann zu Merge-Konflikten führen, wenn wir an denselben Dateien arbeiten, aber das kriegen wir hin.
+
+**Quellen:**
+- https://www.thoughtworks.com/insights/blog/agile-engineering-practices/monorepo-vs-multirepo
+- Eigene Erfahrung aus dem Betrieb
+- …
+
+## 9. Was ist ein Artifact-Repository und welche Aufgaben erfüllt es?
+
+_Geschrieben von Ajna_
+
+_- Welche Rolle spielt ein Artifact-Repository in der Softwareentwicklung und im Bereitstellungsprozess?_
+_- Welche Arten von Artefakten werden typischerweise in einem Repository verwaltet?_
+_- Warum ist ein Artifact-Repository wichtig für CI/CD-Pipelines?_
 
 …
 
-## Transfer in unser Projekt (P3, P3b)
+**Bei uns im Projekt:** …
 
-…
-
-## Quellen
-
-Mehrere Quellen pro Thema.
-
+**Quellen:**
 - …
 
 ## KI-Nachweis
 
-Steht im [KI-Nachweis](../Dokumentation/KI-Nachweis.md) (ein Dokument für alle Abgaben).
+Steht im [KI-Nachweis](../Dokumentation/KI-Nachweis.md). Wer bei seinem Thema KI nutzt, ergänzt dort den Eintrag zu T3.
