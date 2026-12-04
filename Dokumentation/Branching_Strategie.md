@@ -25,7 +25,11 @@ _Diagramm einfügen (z.B. Mermaid oder Bild)._
 
 ### Erlaubte Merge-Wege und Reviews
 
-…
+- Nach `main` kommt alles nur über einen Pull Request. Eine andere Person reviewt und approved, und der Pflicht-Check muss grün sein.
+- **Squash and merge** nehmen wir zum Beispiel bei Doku-Änderungen. Alle Commits vom Branch werden zu einem Commit auf `main`, so bleibt die Historie übersichtlich.
+- _Welche Strategie wir bei Code-Änderungen nehmen, ist noch offen. Das entscheiden wir mit P2._
+
+**Ausnahme bei kleinen Änderungen:** Manchmal ist eine Änderung so klein, dass sie nicht alle Anforderungen an den Pull Request erfüllen kann, zum Beispiel ein Tippfehler ohne Zeitlog-Eintrag. Dann schreibt die Person, die approved, im Kommentar beim Approve, warum die Ausnahme in Ordnung ist. Weil der Pflicht-Check rot bleibt, kann nur ein Admin mergen (Bypass).
 
 ### Anwendungsbeispiele
 
@@ -49,4 +53,4 @@ _Diagramm einfügen (z.B. Mermaid oder Bild)._
 
 | Datum | Änderung | Grund |
 |-------|----------|-------|
-| | Erste Fassung | |
+| 04.12.2026 | Merge-Wege und Ausnahme bei kleinen Änderungen festgehalten | Bisher nur gelebt, nirgends aufgeschrieben |
