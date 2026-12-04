@@ -12,18 +12,19 @@ KI-Nutzung gehört in den [KI-Nachweis](Dokumentation/KI-Nachweis.md), ein Eintr
 
 ## Pflicht bei jeder Arbeit
 
-Jeder Pull Request wird automatisch geprüft (`Pflicht-Check`). Ohne diese drei Punkte kann nicht gemergt werden:
+Jeder Pull Request wird automatisch geprüft (`Pflicht-Check`). Ohne diese Punkte kann nicht gemergt werden:
 
-1. **Zeitlog:** Zeit pro Task im gemeinsamen [Zeitlog](Dokumentation/Zeitlog.md) beim richtigen Tag (auf 15 Minuten genau).
-2. **Projektlog:** Eine Zeile unten im Log dieser Datei – was wurde gemacht.
-3. **KI-Nachweis:** Wenn der PR eine Abgabe ändert (`Theorie/` oder `Code/`), den Eintrag der Abgabe in `Dokumentation/KI-Nachweis.md` ergänzen (offizielles Template). Ohne KI dort „keine KI verwendet“ eintragen.
+1. **Projektlog:** Im Pull Request unter „Was wurde gemacht?“ kurz beschreiben, was gemacht wurde.
+2. **KI-Nachweis:** Wenn der PR eine Abgabe ändert (`Theorie/` oder `Code/`), den Eintrag der Abgabe in `Dokumentation/KI-Nachweis.md` ergänzen (offizielles Template). Ohne KI dort „keine KI verwendet“ eintragen.
+
+Der **Zeitlog** wird nicht geprüft, der PR erinnert daran. Bei einer ganz kleinen Änderung lässt das Label `kleine-änderung` den PR durch.
 
 ## Für KI-Tools in diesem Repository
 
 Wenn du als KI-Assistent in diesem Repository arbeitest:
 
 - Ergänze den Eintrag der passenden Abgabe in `Dokumentation/KI-Nachweis.md` (offizielles Template, keine vollständigen Chats).
-- Ergänze nach getaner Arbeit eine Zeile im Log unten.
+- Beschreibe im Pull Request unter „Was wurde gemacht?“, was gemacht wurde.
 - Erinnere die Person daran, ihre Zeit im Zeitlog einzutragen. Erfinde keine Minuten.
 - Arbeite auf einem Branch, nie direkt auf `main`.
 - Theorietexte, Entscheide und Begründungen schreibt das Team selbst – unterstütze mit Erklärungen, Vergleichen und Reviews.
@@ -48,7 +49,7 @@ Wenn du als KI-Assistent in diesem Repository arbeitest:
 
 ## Log
 
-Neuster Eintrag oben. Format: Datum · Wer · Was · Branch/PR
+Bis 04.12.2026. Seitdem steht das Log in den Pull Requests.
 
 | Datum | Wer | Was wurde gemacht | Branch / PR |
 |-------|-----|-------------------|-------------|

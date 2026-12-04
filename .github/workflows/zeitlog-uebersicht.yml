@@ -1,0 +1,32 @@
+# Rechnet nach jedem Merge die Übersicht im Zeitlog neu aus.
+# So ändert niemand mehr die Übersicht von Hand, und es gibt dort keine Merge-Konflikte.
+name: Zeitlog-Übersicht
+
+on:
+  push:
+    branches: [main]
+    paths: [Dokumentation/Zeitlog.md]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  uebersicht:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Übersicht berechnen
+        run: python3 .github/scripts/zeitlog_uebersicht.py Dokumentation/Zeitlog.md
+
+      - name: Speichern, falls sich etwas geändert hat
+        run: |
+          if git diff --quiet; then
+            echo "Übersicht ist aktuell."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Zeitlog: Übersicht automatisch berechnet"
+          git push
