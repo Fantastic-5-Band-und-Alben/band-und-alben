@@ -202,7 +202,7 @@ _Ergänzung von Leart (Thema 4 und 6)_
 - Auftrag: T3 Continuous Integration, Thema 4 (Branching-Strategien, mit Trunk Based Development im Vergleich) und Thema 6 (Merge-Strategien)
 - KI-Tool: Claude Code
 - Zweck der Nutzung: Gruppen-Repo auswerten (Pull Requests, Commits, Ruleset), Stand meiner Themen prüfen, Gerüst mit den Unterfragen anlegen, meine Quellen den Themen zuordnen, Unterfragen erklären
-- Eigener Startplan ohne KI: [Ergänzen]
+- Eigener Startplan ohne KI: Quellen aus dem Auftrag selbst gelesen und eigene Notizen zu Thema 4 und 6 gemacht
 
 ### KI-Nutzung
 
@@ -211,18 +211,18 @@ _Ergänzung von Leart (Thema 4 und 6)_
 
 ### Validierung
 
-- Prüfung durch Tests, Logs, Pipeline, Review, Screenshot oder Quelle: [Ergänzen]
-- Resultat der Prüfung: [Ergänzen]
-- Korrekturen nach der Prüfung: [Ergänzen]
+- Prüfung durch Tests, Logs, Pipeline, Review, Screenshot oder Quelle: Die Angaben der KI zu PRs und Commits auf GitHub nachgeschaut (z.B. PR #33, #37 und die Squash-Commits)
+- Resultat der Prüfung: Die Angaben stimmen. Zusätzlich wurden #38 und #66 mit einem Merge Commit gemergt
+- Korrekturen nach der Prüfung: Die Aussage, dass nur einmal mit Merge Commit gemergt wurde, korrigiert
 
 ### Eigenleistung
 
-- Was habe ich selbst entschieden? [Ergänzen]
+- Was habe ich selbst entschieden? Welche Quellen ich nehme und was ich unter Thema 4 und 6 schreibe. Den Text schreibe ich selbst, einen KI-Entwurf in meinen Notizen übernehme ich nicht
 
 ### Reflexion
 
-- Wo hat KI geholfen? [Ergänzen]
-- Was habe ich durch den KI-Einsatz fachlich gelernt? [Ergänzen]
+- Wo hat KI geholfen? Beim Verstehen der Unterfragen und beim Auswerten des Repos
+- Was habe ich durch den KI-Einsatz fachlich gelernt? Dass wir im Team nicht immer gleich mergen und dass ein Ruleset nur hilft, wenn sich alle daran halten
 
 
 
