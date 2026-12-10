@@ -90,26 +90,33 @@ _Geschrieben von Leart_
 
 ### Warum sind Branching-Strategien für die Versionskontrolle wichtig?
 
-…
+Eine Branching-Strategie legt fest, welche Branches es gibt, wofür sie da sind und wie Änderungen zurück in `main` kommen. Ohne klare Regeln arbeitet jeder anders, Branches bleiben lange offen und es entstehen grosse Merge-Konflikte. Mit einer Strategie bleibt `main` geschützt, Code Reviews sind möglich und die CI-Pipeline weiss, auf welchen Branches sie laufen soll.
 
 ### Welche Branching-Strategien werden häufig verwendet, und worin unterscheiden sie sich?
 
-…
+Die bekanntesten Ansätze sind GitHub Flow, GitFlow und Trunk-Based Development. Bei GitHub Flow gibt es nur `main` und kurze Feature-Branches, die über einen Pull Request zurückgemergt werden. GitFlow hat zusätzlich einen dauerhaften `develop`-Branch sowie `release`- und `hotfix`-Branches.
+
+| | Trunk-Based | GitHub Flow | GitFlow |
+| --- | --- | --- | --- |
+| Dauerhafte Branches | nur `main` | nur `main` | `main` und `develop` |
+| Feature-Branches | höchstens 1–2 Tage | kurz | oft mehrere Wochen |
+| Releases | mehrmals täglich | täglich bis wöchentlich | geplant, seltener |
+| Aufwand | gering, braucht aber gute Tests | gering | hoch |
 
 ### Wie beeinflussen unterschiedliche Strategien die Code-Organisation und den Arbeitsfluss in Teams?
 
-…
+GitFlow gibt viel Struktur vor und eignet sich, wenn mehrere Versionen gepflegt werden müssen. Weil Features aber lange auf eigenen Branches liegen, merkt das Team erst spät, ob der Code zusammenpasst. Bei kurzen Branches wie in GitHub Flow integriert das Team öfter, die Konflikte bleiben klein und Reviews gehen schneller. Dafür muss `main` immer lauffähig sein.
 
 ### Trunk Based Development im Vergleich
 
-…
+Bei Trunk-Based Development arbeiten alle auf einem Branch, dem Trunk (`main`), entweder direkt oder mit Branches, die höchstens ein bis zwei Tage leben. Bei jedem Commit läuft CI, damit `main` jederzeit releasebereit ist. Unfertige Features werden mit Feature Flags versteckt. Das ergibt wenige Konflikte und schnelle Deployments, funktioniert aber nur mit guten automatischen Tests. Darum wird oft empfohlen, mit GitHub Flow zu starten und erst später zu Trunk-Based zu wechseln.
 
-**Bei uns im Projekt:** …
+**Bei uns im Projekt:** Wir arbeiten nach GitHub Flow. `main` ist durch ein Ruleset geschützt, und jede Aufgabe bekommt einen kurzen Branch mit der Task-Nummer, zum Beispiel `t3/59-branching-merge`. Für Trunk-Based fehlt uns noch die Testabdeckung, und GitFlow wäre für unser kleines Team zu viel Aufwand.
 
 **Quellen:**
+- [TBZ M324 – T3 Theorie Continuous Integration](https://ch-tbz-it.gitlab.io/Stud/m324/Projekt/T3_Theorie_Continuous_Integration/)
 - [AWS Prescriptive Guidance – Git branching strategies](https://docs.aws.amazon.com/prescriptive-guidance/latest/choosing-git-branch-approach/git-branching-strategies.html)
 - [dev.to – Git Branching Strategies: Trunk-Based vs GitFlow vs GitHub Flow](https://dev.to/instadevops/git-branching-strategies-trunk-based-vs-gitflow-vs-github-flow-4ejb)
-- [DataCamp – Git Branching Strategy Guide](https://www.datacamp.com/tutorial/git-branching-strategy-guide)
 
 ## 5. Wie kann man Commits und Branches mit User Stories verknüpfen?
 
@@ -156,22 +163,26 @@ _Geschrieben von Leart_
 
 ### Welche Ansätze gibt es, um Änderungen aus einem Branch in einen anderen zu integrieren?
 
-…
+Beim **Merge-Commit** bleiben alle Commits erhalten, und Git erstellt zusätzlich einen Merge-Commit. Bei **Squash and Merge** werden alle Commits zu einem einzigen zusammengefasst. Bei **Rebase and Merge** werden die Commits einzeln auf den Zielbranch gesetzt, ohne Merge-Commit und mit neuen Commit-IDs.
 
 ### Wie beeinflussen unterschiedliche Merge-Strategien die Historie und die Nachvollziehbarkeit von Änderungen?
 
-…
+| Strategie | Historie | Nachvollziehbarkeit |
+| --- | --- | --- |
+| Merge-Commit | mit Verzweigungen | sehr gut, alle Schritte sichtbar |
+| Squash and Merge | linear, ein Commit pro Feature | übersichtlich, Zwischenschritte fehlen in `main` |
+| Rebase and Merge | linear, alle Commits | Schritte sichtbar, Herkunft aus dem Branch nicht mehr |
 
 ### Unter welchen Umständen wird welche Strategie bevorzugt?
 
-…
+Ein Merge-Commit lohnt sich bei grossen Features, bei denen jeder einzelne Commit wichtig ist. Squash passt, wenn ein Pull Request eine einzige Änderung mit vielen kleinen Fix-Commits ist. Rebase nimmt man, wenn man eine lineare Historie will und die Commits schon sauber sind.
 
-**Bei uns im Projekt:** …
+**Bei uns im Projekt:** Wir nutzen Squash and Merge. So wird jeder Pull Request zu einem Commit in `main`, und man sieht sofort, welche Task welche Änderung gebracht hat. Die Zwischencommits bleiben im Pull Request auf GitHub sichtbar.
 
 **Quellen:**
 - [GitHub Docs – About pull request merges](https://docs.github.com/en/pull-requests/reference/pull-request-merges)
-- [GitLab Docs – Merge methods](https://docs.gitlab.com/user/project/merge_requests/methods)
 - [Atlassian – Pull request merge strategies: the great debate](https://www.atlassian.com/blog/jira-service-management/pull-request-merge-strategies-the-great-debate)
+- [GitLab Docs – Merge methods](https://docs.gitlab.com/user/project/merge_requests/methods)
 
 ## 7. Was ist Semantic Versioning und wie wird es eingesetzt?
 
