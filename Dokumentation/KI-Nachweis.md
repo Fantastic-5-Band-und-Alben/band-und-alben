@@ -195,6 +195,35 @@ _Eintrag von Leon (Thema 5 und 8). Die anderen ergänzen ihren Teil, falls sie K
 - Wo hat KI geholfen? Beim Finden von Lücken und beim Strukturieren
 - Was habe ich durch den KI-Einsatz fachlich gelernt? Das nächste mal vorher checken ob quellen drin sind dann sparr ich mir ein commit.
 
+_Ergänzung von Leart (Thema 4 und 6)_
+
+### KI-Nachweis
+
+- Auftrag: T3 Continuous Integration, Thema 4 (Branching-Strategien, mit Trunk Based Development im Vergleich) und Thema 6 (Merge-Strategien)
+- KI-Tool: Claude Code
+- Zweck der Nutzung: Gruppen-Repo auswerten (Pull Requests, Commits, Ruleset), Stand meiner Themen prüfen, Gerüst mit den Unterfragen anlegen, meine Quellen den Themen zuordnen, Unterfragen erklären
+- Eigener Startplan ohne KI: [Ergänzen]
+
+### KI-Nutzung
+
+- Promptauszug oder Kurzfassung: „Prüf im Repo, was für mich bei T3 noch offen ist.“ Danach: „Bereite unter Thema 4 und 6 ein Gerüst vor, ordne meine Quellen zu und erklär mir die Unterfragen. Den Text schreibe ich selbst.“
+- Wichtigste KI-Antwort: Auswertung des Repos. Wir arbeiten nach GitHub Flow, mergen fast immer mit Squash, und einzelne PRs (#33, #37) wurden trotz rotem Check oder ohne Approval gemergt. Ein Textentwurf der KI für „Bei uns im Projekt“ in meinen Notizen wird nicht übernommen.
+
+### Validierung
+
+- Prüfung durch Tests, Logs, Pipeline, Review, Screenshot oder Quelle: [Ergänzen]
+- Resultat der Prüfung: [Ergänzen]
+- Korrekturen nach der Prüfung: [Ergänzen]
+
+### Eigenleistung
+
+- Was habe ich selbst entschieden? [Ergänzen]
+
+### Reflexion
+
+- Wo hat KI geholfen? [Ergänzen]
+- Was habe ich durch den KI-Einsatz fachlich gelernt? [Ergänzen]
+
 
 
 ---

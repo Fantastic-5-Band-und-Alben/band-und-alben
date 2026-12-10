@@ -29,6 +29,7 @@ Zusammen gearbeitet: 30 Min. lesen, 20 Min. Pause (nicht gezählt), 15 Min. Dail
 | Leon | #13 | 145 | T3: Auftrag aufgeteilt, Gerüst fürs Team, Thema 5 und 8 geschrieben |
 | Leon | Nacharbeitungen des t3 auftrages | 60 | als PO musste ich nachträglich noch sachen checken um dem Team mitzuteilen fals was fehlt. |
 | Leart | Meeting | 10 | (usfülle) |
+| Leart | #59 | ? | T3: Thema 4 und 6 (Branching- und Merge-Strategien) |
 | Ajna | Meeting | 10 | (usfülle) |
 | Levin | Meeting | 10 | (usfülle) |
 | Rana | Meeting | 10 | (usfülle) |

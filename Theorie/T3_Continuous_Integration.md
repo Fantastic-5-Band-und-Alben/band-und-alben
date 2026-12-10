@@ -88,17 +88,28 @@ _- Welche Arten von Tests werden dabei typischerweise automatisiert, und wie wir
 
 _Geschrieben von Leart_
 
-_- Trunk Based Development speziell in den Vergleich aufnehmen._
-_- Warum sind Branching-Strategien für die Versionskontrolle wichtig?_
-_- Wie beeinflussen unterschiedliche Strategien die Code-Organisation und den Arbeitsfluss in Teams?_
-_- Welche Branching-Strategien werden häufig verwendet, und worin unterscheiden sie sich?_
+### Warum sind Branching-Strategien für die Versionskontrolle wichtig?
+
+…
+
+### Welche Branching-Strategien werden häufig verwendet, und worin unterscheiden sie sich?
+
+…
+
+### Wie beeinflussen unterschiedliche Strategien die Code-Organisation und den Arbeitsfluss in Teams?
+
+…
+
+### Trunk Based Development im Vergleich
 
 …
 
 **Bei uns im Projekt:** …
 
 **Quellen:**
-- …
+- [AWS Prescriptive Guidance – Git branching strategies](https://docs.aws.amazon.com/prescriptive-guidance/latest/choosing-git-branch-approach/git-branching-strategies.html)
+- [dev.to – Git Branching Strategies: Trunk-Based vs GitFlow vs GitHub Flow](https://dev.to/instadevops/git-branching-strategies-trunk-based-vs-gitflow-vs-github-flow-4ejb)
+- [DataCamp – Git Branching Strategy Guide](https://www.datacamp.com/tutorial/git-branching-strategy-guide)
 
 ## 5. Wie kann man Commits und Branches mit User Stories verknüpfen?
 
@@ -143,16 +154,24 @@ In meiner Firma geht alles von der User Story aus. Dort werden die Tasks erstell
 
 _Geschrieben von Leart_
 
-_- Welche Ansätze gibt es, um Änderungen aus einem Branch in einen anderen zu integrieren?_
-_- Wie beeinflussen unterschiedliche Merge-Strategien die Historie und die Nachvollziehbarkeit von Änderungen?_
-_- Unter welchen Umständen wird welche Strategie bevorzugt?_
+### Welche Ansätze gibt es, um Änderungen aus einem Branch in einen anderen zu integrieren?
+
+…
+
+### Wie beeinflussen unterschiedliche Merge-Strategien die Historie und die Nachvollziehbarkeit von Änderungen?
+
+…
+
+### Unter welchen Umständen wird welche Strategie bevorzugt?
 
 …
 
 **Bei uns im Projekt:** …
 
 **Quellen:**
-- …
+- [GitHub Docs – About pull request merges](https://docs.github.com/en/pull-requests/reference/pull-request-merges)
+- [GitLab Docs – Merge methods](https://docs.gitlab.com/user/project/merge_requests/methods)
+- [Atlassian – Pull request merge strategies: the great debate](https://www.atlassian.com/blog/jira-service-management/pull-request-merge-strategies-the-great-debate)
 
 ## 7. Was ist Semantic Versioning und wie wird es eingesetzt?
 
