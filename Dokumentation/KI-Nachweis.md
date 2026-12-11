@@ -262,14 +262,14 @@ _Ergänzung von Levin (Thema 3)_
 - Auftrag: T3 Continuous Integration, Thema 3 (Continuous Testing)
 - KI-Tool: Claude
 - Zweck der Nutzung: Unterfragen erklären lassen, Gliederung und Quellenvorschläge zu den drei Fragen, meinen Entwurf mit unserem Projekt abgleichen, Rechtschreibung und Grammatik prüfen
-- Eigener Startplan ohne KI: _Levin ergänzt_
+- Eigener Startplan ohne KI: Auftrag gelesen und eigene Notizen gemacht
 
 ### KI-Nutzung
 
 - Promptauszug oder Kurzfassung: „Analysiere Thema 3 und gib mir einen Guide.“ Danach: „Analysiere, ob mein Text anhand unseres Projekts stimmt.“
 - Wichtigste KI-Antwort: Der Entwurf passt zu P2, #30 und dem Pflicht-Check. Der GitHub-Link war falsch, und das End-to-End-Beispiel war dasselbe wie der Integrationstest #30.
-- Übernommene Vorschläge: Gliederung nach den drei Auftragsfragen, korrigierter GitHub-Link, klare Trennung von Integrationstest (#30) und End-to-End-Test, #30 als geplant formuliert
-- Angepasste oder verworfene Vorschläge: _Levin ergänzt_
+- Übernommene Vorschläge: Rechtschreibung, Grammatik und Umformulierungen, korrigierter GitHub-Link, klare Trennung von Integrationstest (#30) und End-to-End-Test, #30 als geplant formuliert
+- Angepasste oder verworfene Vorschläge: Übernommen wurden nur Rechtschreibung, Grammatik und Umformulierungen sowie die Korrekturen aus der Prüfung (Link, Trennung Integrations- und End-to-End-Test, #30 als geplant). Weitere Vorschläge habe ich nicht übernommen.
 
 ### Validierung
 
@@ -279,14 +279,14 @@ _Ergänzung von Levin (Thema 3)_
 
 ### Eigenleistung
 
-- Was habe ich selbst entschieden? _Levin ergänzt_
-- Was kann ich in einem Code-Walkthrough, Pipeline-Walkthrough oder Fachgespräch erklären? _Levin ergänzt_
+- Was habe ich selbst entschieden? Aufbau, Beispiele und Quellenauswahl
+- Was kann ich in einem Code-Walkthrough, Pipeline-Walkthrough oder Fachgespräch erklären? Alle Themen meines Abschnitts: Unterschied zu traditionellem Testen, Rolle im Entwicklungszyklus, Testarten und Wirksamkeit, Bezug zu unserem Projekt
 
 ### Reflexion
 
 - Wo hat KI geholfen? Beim Verstehen der Unterfragen und beim Abgleich mit dem Projekt
-- Wo war KI falsch, unvollständig oder zu allgemein? _Levin ergänzt_
-- Was habe ich durch den KI-Einsatz fachlich gelernt? _Levin ergänzt_
+- Wo war KI falsch, unvollständig oder zu allgemein?
+- Was habe ich durch den KI-Einsatz fachlich gelernt? Unterschied zu traditionellem Testen, Rolle im Entwicklungszyklus, Testarten und Wirksamkeit sowie der Bezug zu unserem Projekt
 
 ---
 
