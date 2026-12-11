@@ -16,13 +16,13 @@ Verantwortlich heisst nicht „macht alles allein“ – Aufgaben rotieren, alle
 | CI/CD | Ajna | Pipelines, Artefakt-Repository, Deployment, Rollback |
 | Testing | alle | Unit Tests zum eigenen Code, Review der Tests der anderen |
 
-### Meeting-Rollen (wechseln jede Woche)
+### Meeting-Rollen
 
-| Sprint | Moderation | Protokoll | Timekeeper |
-|--------|------------|-----------|------------|
-| Sprint 1 | | | |
-| Sprint 2 | | | |
-| Sprint 3 | | | |
+Die Rollen sind seit dem Projektstart bei allen Meetings gleich.
+
+| Moderation | Protokoll | Timekeeper |
+|------------|-----------|------------|
+| Leon | Leon | Leart |
 
 ## Meetings
 
@@ -30,8 +30,8 @@ Wir arbeiten in Sprints von einer Woche. Das Team-Meeting ist **jeden Freitag**.
 
 | Meeting | Wann | Dauer | Inhalt / Agenda | Wer |
 |---------|------|-------|-----------------|-----|
-| Sprint-Meeting | Freitag | | 1. Rückblick letzter Sprint (Review) · 2. Was lief gut, was verbessern wir? (Retro) · 3. Planung nächster Sprint (Karten ziehen, zuweisen) | alle |
-| Austausch unter der Woche | | | | |
+| Sprint-Meeting | Freitag | Daily 15 Min., Retro 15 Min. | 1. Rückblick letzter Sprint (Review) · 2. Was lief gut, was verbessern wir? (Retro) · 3. Planung nächster Sprint (Karten ziehen, zuweisen) | alle |
+| Austausch unter der Woche | Mittwoch | nach Bedarf | Wir schauen zusammen an, was fehlt und was noch nicht gemacht wurde. Danach schreibt Leon jeder Person persönlich, was bei ihr noch fehlt. Das muss bis spätestens Donnerstag erledigt sein. | alle |
 | Teamtermin mit Lehrperson | wöchentlich, 30 Min. | 30 Min. | Fachgespräche W2, 5, 6, 9 · Lernchecks W3, 7 | alle |
 
 ### So läuft ein Freitag (Modultag)
@@ -41,18 +41,28 @@ Wir arbeiten in Sprints von einer Woche. Das Team-Meeting ist **jeden Freitag**.
 3. **Daily** (15 Min.): Wir sprechen das Thema zusammen durch, klären Fragen und teilen auf, wer was macht.
 4. **Arbeiten** (9:30–11:20): Jede Person arbeitet an ihrem Teil. Den schriftlichen Teil teilen wir auf, verstehen muss aber jede Person alles (Fachgespräch).
 5. **Selbst einreichen:** Jede Person committet ihren Teil selbst, auf einem eigenen Branch mit eigenem Pull Request. (Seit 04.12., vorher hat eine Person alles zusammengetragen.)
-6. **Retro** (ca. 10 Min.) am Ende des Tages: Was lief gut, was machen wir nächstes Mal besser?
+6. **Retro** (15 Min.) am Ende des Tages: Was lief gut, was machen wir nächstes Mal besser?
 
 ## Arbeitsprozess
 
 - Aufgaben stehen auf dem [Kanban Board](https://github.com/orgs/Fantastic-5-Band-und-Alben/projects/1) mit Sprint und Team.
 - Phasen: Backlog → To Do → In Progress → Review → Done
 - **Nie direkt auf `main`**: immer Branch mit Task-Nummer → Pull Request (verknüpft sich automatisch mit dem Task) → Review durch eine andere Person → Merge.
-- Was gemacht wurde, kommt ins [CLAUDE.md](../CLAUDE.md), KI-Nutzung pro Abgabe in den [KI-Nachweis](KI-Nachweis.md).
+- Was gemacht wurde, steht im Pull Request unter „Was wurde gemacht?“, KI-Nutzung pro Abgabe im [KI-Nachweis](KI-Nachweis.md).
 - Die Services arbeiten gegen einen festgelegten API-Contract; Änderungen nur nach Absprache.
 - **Texte schreiben wir von Hand.** KI darf nur Grammatik und Satzstellung überarbeiten. Das steht jeweils in der Abgabe und im [KI-Nachweis](KI-Nachweis.md).
 - Immer genug Tasks in To Do, damit niemand Leerlauf hat.
-- Weg einer Anforderung bis zur Auslieferung: _ergänzen_
+
+### Weg einer Anforderung bis zur Auslieferung
+
+1. **User Story:** Der PO erfasst die Anforderung als User Story auf dem Board und teilt sie in Tasks auf.
+2. **Planung:** Im Sprint-Meeting am Freitag ziehen wir die Tasks nach To Do und teilen sie einer Person zu.
+3. **Branch:** Die Person erstellt den Branch direkt aus der Karte, mit der Task-Nummer im Namen (z. B. `t3/55-thema-1-9`). Die Karte geht auf In Progress.
+4. **Arbeiten:** Zeit im Zeitlog eintragen und bei Abgaben den KI-Nachweis ausfüllen.
+5. **Pull Request:** Unter „Was wurde gemacht?“ kurz beschreiben, was gemacht wurde. Der PR wird automatisch mit dem Task verknüpft. Die Karte geht auf Review.
+6. **Check und Review:** Der Pflicht-Check muss grün sein, und eine andere Person reviewt und approvt.
+7. **Merge:** Nach dem Merge auf `main` wird der Task automatisch geschlossen und geht auf Done.
+8. **Auslieferung:** Ab P3 baut und testet die Pipeline bei jedem Pull Request automatisch. Ab P4 wird nach dem Merge automatisch deployt.
 
 ## Daily-Protokolle
 
@@ -76,4 +86,4 @@ Retro am Ende des Tages: Was lief gut, was machen wir nächstes Mal besser?
 
 | Datum | Feedback | Nächster Lernschritt / Aufgabe |
 |-------|----------|--------------------------------|
-| | | |
+| 27.11.2026 (FG1) | Die Gruppendynamik ist gut. Der Lehrperson gefällt, wie wir zusammenarbeiten, und wir sind auf einem guten Weg. Verbessern sollen wir: Prompt-Log und KI-Nachweis sind doppelt, und es ist nicht klar, was gilt. Wir sollen keine eigene Vorlage nehmen, sondern das offizielle KI-Nachweis-Template. Ins Lernjournal gehört keine technische Dokumentation. Beim Zeitlog sollen wir eine gemeinsame Sicht machen, die auch uns selbst hilft. Die Technologiewahl mit Begründung müssen wir noch finalisieren. | Prompt-Log gestrichen, es gilt nur noch der [KI-Nachweis](KI-Nachweis.md) nach dem offiziellen Template. Im Lernjournal schreiben wir nur noch die persönliche Reflexion. Es gibt nur noch einen gemeinsamen [Zeitlog](Zeitlog.md) mit einer Übersicht für alle. Die Technologiewahl ist am 11.12. finalisiert ([Applikation/Technologie](Applikation_Technologie.md)). |
