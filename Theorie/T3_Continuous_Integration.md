@@ -121,13 +121,90 @@ _- Wie unterscheidet sich Continuous Testing von traditionellen Testmethoden?_
 _- Welche Rolle spielt Continuous Testing im Entwicklungszyklus?_
 _- Welche Arten von Tests werden dabei typischerweise automatisiert, und wie wird ihre Effektivität sichergestellt?_
 
-…
+### Was ist der Unterschied zwischen traditionellem Testen und Continuous Testing?
 
-**Bei uns im Projekt:** …
+Beim traditionellen Testen wird die Software meistens erst am Ende der Entwicklung richtig getestet. Das bedeutet, dass Fehler manchmal erst spät entdeckt werden. Wenn zu diesem Zeitpunkt schon viele andere Funktionen darauf aufbauen, kann es aufwendiger werden, den Fehler zu finden und zu beheben.
 
-**Quellen:**
+Bei Continuous Testing werden die Tests direkt in den Entwicklungsprozess eingebaut. Wenn ein Entwickler eine Änderung committet oder einen Pull Request erstellt, können die Tests automatisch gestartet werden. So sieht man schneller, ob etwas nicht funktioniert.
 
-- …
+Der grosse Vorteil ist, dass Fehler früher gefunden werden. Dadurch kann man sie meistens einfacher beheben und muss nicht erst am Ende des Projekts viele Probleme auf einmal lösen.
+
+| Punkt | Traditionelles Testen | Continuous Testing |
+| ----- | --------------------- | ------------------ |
+| Zeitpunkt | Eher am Ende | Während der Entwicklung |
+| Wer testet? | Oft ein Testteam | Entwickler und automatische Tests |
+| Feedback | Kann länger dauern | Meistens schnell |
+| Fehler beheben | Oft aufwendiger | Meistens einfacher |
+| Risiko beim Release | Eher höher | Durch frühe Tests geringer |
+
+### Welche Rolle hat Continuous Testing im Entwicklungszyklus?
+
+Continuous Testing gehört zu Continuous Integration und Continuous Delivery. Dabei wird jede Änderung am Code möglichst früh überprüft.
+
+Eine Pipeline kann zum Beispiel so ablaufen:
+
+1. Ein Entwickler macht eine Änderung und pusht sie auf GitHub.
+2. Das Projekt wird gebaut.
+3. Die Unit-Tests werden ausgeführt.
+4. Danach werden die Integrationstests gestartet.
+5. Weitere Tests können ausgeführt werden.
+6. Wenn alle erforderlichen Checks erfolgreich sind, kann die Änderung weitergegeben und später veröffentlicht werden.
+
+Die Tests funktionieren dabei wie eine Kontrolle. Man nennt das auch Quality Gate. Wenn ein Test fehlschlägt, sieht man das direkt in der Pipeline.
+
+Ein Pull Request kann zusätzlich so eingestellt werden, dass er erst gemergt werden darf, wenn alle verpflichtenden Checks erfolgreich sind. Dadurch wird verhindert, dass fehlerhafter Code einfach in den Hauptbranch kommt.
+
+### Welche Testarten gibt es und was macht sie wirksam?
+
+Es gibt verschiedene Arten von Tests. Eine bekannte Darstellung dafür ist die Testpyramide.
+
+**Unit-Tests:**
+
+Bei Unit-Tests wird eine einzelne Funktion oder Komponente getestet. Dabei werden andere Services oder Datenbanken normalerweise nicht direkt verwendet. Diese Tests sind schnell und helfen, Fehler in einzelnen Funktionen zu finden.
+
+**Integrationstests:**
+
+Bei Integrationstests wird überprüft, ob verschiedene Komponenten richtig miteinander funktionieren. Man testet also nicht nur eine einzelne Funktion, sondern auch die Kommunikation zwischen mehreren Teilen des Systems.
+
+**End-to-End-Tests:**
+
+Diese Tests prüfen einen ganzen Ablauf über mehrere Systemteile hinweg.
+
+Die Testpyramide zeigt, dass man viele Unit-Tests, weniger Integrationstests und nur wenige End-to-End-Tests haben sollte. Das liegt daran, dass Unit-Tests schneller und einfacher auszuführen sind. Die anderen Tests brauchen meistens mehr Zeit und sind aufwendiger.
+
+Damit Tests sinnvoll sind, müssen sie auch zuverlässig sein. Sie sollten möglichst schnell laufen und nicht zufällig einmal funktionieren und einmal fehlschlagen. Ausserdem sollte man nicht nur testen, ob etwas funktioniert, sondern auch, was passiert, wenn etwas schiefgeht. Eine hohe Testabdeckung allein reicht nicht aus, weil damit noch nicht garantiert ist, dass die Tests auch die richtigen Ergebnisse überprüfen.
+
+### Bei uns im Projekt
+
+In unserem Projekt wird das Thema Testing vor allem in P2 und P3 behandelt. In P2 sollen pro Endpoint zwei bis drei Unit-Tests geschrieben werden. Diese Tests sollen unabhängig laufen, also ohne eine echte Datenbank oder andere Services zu verwenden.
+
+Als Integrationstest ist US3 → US2 (#30) geplant. Dabei soll geprüft werden, ob der Album-Service richtig mit dem Band-Service kommunizieren kann. Es sollen verschiedene Situationen getestet werden: Die Band existiert, die Band existiert nicht oder der Band-Service ist nicht erreichbar. So soll geprüft werden, ob der Album-Service auch mit Fehlern des anderen Services richtig umgehen kann.
+
+Ein End-to-End-Test geht noch einen Schritt weiter. Dabei wird ein kompletter Ablauf vom Client bis zu den Datenbanken getestet. In unserem Projekt könnte man mit Docker Compose zuerst eine Band über US1 erfassen, diese anschliessend über US2 wieder auslesen und danach über US3 ein Album für diese Band erstellen. Dabei werden beide Services und beide Datenbanken verwendet. So wird überprüft, ob der ganze Ablauf funktioniert und die Daten richtig gespeichert werden.
+
+In P3 ist geplant, die Tests mit GitHub Actions automatisch auszuführen. Dadurch müssen die Tests nicht jedes Mal von Hand gestartet werden. Später könnte ein verpflichtender Status Check dafür sorgen, dass ein Pull Request erst gemergt werden kann, wenn alle wichtigen Tests erfolgreich waren.
+
+Unser aktueller Pflicht-Check ist kein Test-Check. Er überprüft unter anderem das Projektlog und den KI-Nachweis. Er zeigt zwar ebenfalls das Prinzip eines Quality Gates, prüft aber nicht direkt den Code.
+
+### Quellen
+
+**1. Martin Fowler – The Practical Test Pyramid**
+
+https://martinfowler.com/articles/practical-test-pyramid.html
+
+Daraus habe ich den Aufbau der Testpyramide und die Unterschiede zwischen den verschiedenen Testarten verwendet.
+
+**2. Atlassian – Software Testing in Continuous Delivery**
+
+https://www.atlassian.com/continuous-delivery/software-testing
+
+Diese Quelle erklärt, weshalb automatisierte Tests während der Entwicklung sinnvoll sind und wie sie in eine Pipeline eingebaut werden können.
+
+**3. GitHub – About Status Checks**
+
+https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/collaborating-on-repositories-with-code-quality-features/about-status-checks
+
+Diese Dokumentation erklärt, wie Status Checks funktionieren und wie man verhindern kann, dass ein Pull Request trotz fehlgeschlagener Prüfungen gemergt wird.
 
 ## 4. Was ist eine Branching-Strategie und welches sind die bekanntesten Ansätze?
 
