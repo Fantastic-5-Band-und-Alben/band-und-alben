@@ -14,7 +14,7 @@ Ein Dokument für alle. Pro Modultag sieht man auf einen Blick, wer wie lange wo
 
 | Datum      | Leon    | Leart | Ajna | Levin | Rana |
 | ---------- | ------- | ----- | ---- | ----- | ---- |
-| 11.12.2026 | 240     |       |      |       |      |
+| 11.12.2026 | 240     |       |      | 240   |      |
 | 04.12.2026 | 250     | 165   | 200  |       | 145  |
 | 27.11.2026 | 165     | 165   | 165  | 165   | 165  |
 | 13.11.2026 | 150 + ? | 150   | 150  | 150   | 150  |
@@ -30,6 +30,10 @@ Zusammen gearbeitet: 15 Min. Daily, 9:00–11:30 und 13:00–14:00 Arbeit, 15 Mi
 | Leon | Meeting | 30      | Daily 15 Min. und Retro 15 Min.                                                                                                                                   |
 | Leon | D1      | 150     | D1 geprüft, Technologieentscheid mit Architektur und Risiken festgehalten, D3 ergänzt (Rollen, Austausch am Mittwoch, Weg einer Anforderung, FG1), PR #69, Review von PR #68 |
 | Leon | D2      | 60      | D2 erste Fassung: Branching-Strategie und Semantic Versioning, Zeitlog und KI-Nachweis                                                                           |
+| Levin | Meeting | 30      | Daily 15 Min. und Retro 15 Min. |
+| Levin | #58     | 150     | T3: Thema 3 (Continuous Testing) fertig geschrieben, mit unserem Projekt abgeglichen (P2, #30, Pflicht-Check), Quellen geprüft, Beispiele zu Integrations- und End-to-End-Test überarbeitet, PR #70 |
+| Levin | #58     | 45      | KI-Nachweis Thema 3 ausgefüllt, PR-Beschreibung und Projektlog |
+| Levin | Planung | 15      | Zeitlog 04.12. nachgetragen (PR #68), offene Punkte für heute geprüft |
 
 ## 04.12.2026
 
