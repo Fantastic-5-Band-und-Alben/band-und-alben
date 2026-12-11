@@ -14,6 +14,7 @@ Das ist die **einzige Datei** für unsere KI-Nutzung. Ein separates Prompt-Log g
 | T1 DevOps-Kultur          | Ja            | [T1](#t1--devops-kultur)                   |
 | T2 DevOps-Prozesse        | Ja            | [T2](#t2--devops-prozesse)                 |
 | T3 Continuous Integration | Ja            | [T3](#t3--continuous-integration)          |
+| D1–D3 Dokumentation       | Ja            | [D1–D3](#d1d3--dokumentation)              |
 | P2 Applikation v1         |               |                                            |
 | P3 / P3b CI und Artefakte |               |                                            |
 | T4 Continuous Deployment  |               |                                            |
@@ -254,6 +255,40 @@ _Ergänzung von Ajna (Thema 1 und 9)_
 
 - Wo hat KI geholfen? Bei der sprachlichen Korrektur und der Überprüfung der Vollständigkeit.
 - Was nehme ich für den nächsten Auftrag mit? Die Anforderungen weiterhin vor der Abgabe kontrollieren, damit keine wichtigen Punkte vergessen gehen.
+
+---
+
+## D1–D3 – Dokumentation
+
+_Eintrag von Leon (11.12.2026)_
+
+### KI-Nachweis
+
+- Auftrag: D1 prüfen, Applikation/Technologie (Technologieentscheid), D3 Meetings und Arbeitsprozesse ergänzen, D2 erste Fassung (Branching-Strategie und Semantic Versioning)
+- KI-Tool: Claude Code
+- Zweck der Nutzung: Anforderungen von D1 und D2 aus dem Kursmaterial holen und mit unserem Repo vergleichen, Vorschläge für Framework, Datenbank und Tests.
+- Eigener Startplan ohne KI: Die Sprachen haben wir im Team selbst entschieden (Band-Service C#, Album-Service TypeScript). Für D3 habe ich die Rollen, den Austausch am Mittwoch, die Dauer der Meetings und das Feedback aus FG1 selbst geliefert.
+
+### KI-Nutzung
+
+- Promptauszug oder Kurzfassung: „Haben wir D1 erreicht?“ 
+- Wichtigste KI-Antwort: D1 verlangt nur einen Ordner mit einer Datei pro Thema. Bewertet wird aber der Inhalt, und bei Applikation/Technologie fehlte noch einiges.
+- Übernommene Vorschläge: ASP.NET Core, Express, PostgreSQL mit einer eigenen Datenbank.
+- Angepasste oder verworfene Vorschläge: Die Dauer für den Austausch am Mittwoch steht auf „nach Bedarf“, weil wir keine feste Dauer haben.
+
+### Validierung
+
+- Prüfung durch Tests, Logs, Pipeline, Review, Screenshot oder Quelle: Anforderungen aus dem Kursmaterial (D1, D2) mit den Texten abgeglichen. Die Angaben zu unseren Merges (#66, #67, #69) und den Repo-Einstellungen auf GitHub nachgeschaut. Das Git-Diagramm wurde mit dem Mermaid-Parser geprüft. 
+### Eigenleistung
+
+- Was habe ich selbst entschieden? Die Sprachen pro Service, wer in welchem Team ist, die Meeting-Rollen, den Austausch am Mittwoch, welche Vorschläge wir übernehmen
+- Was kann ich in einem Code-Walkthrough, Pipeline-Walkthrough oder Fachgespräch erklären? Warum wir uns für die Frameworks entschieden haben, wie ein Branch heisst und wie er mit dem Task verknüpft wird, wann man MAJOR, MINOR oder PATCH erhöht und warum jeder Service seine eigene Version hat
+
+### Reflexion
+
+- Wo hat KI geholfen? Beim Vergleichen mit den Anforderungen. Ohne den Abgleich hätte ich nicht gemerkt, dass in D3 das Feedback aus FG1 fehlt.
+- Wo war KI falsch, unvollständig oder zu allgemein? Die Beispielnummern in D2 (#80, `p2/16-bands-auslesen`) sind erfunden und nur zur Erklärung da.
+- Was habe ich durch den KI-Einsatz fachlich gelernt? Dass bei einem Monorepo der Name des Service in den Versions-Tag gehört, sonst weiss man nicht, zu welchem Service die Version gehört.
 
 ---
 
