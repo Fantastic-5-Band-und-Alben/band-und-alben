@@ -14,7 +14,7 @@ Ein Dokument für alle. Pro Modultag sieht man auf einen Blick, wer wie lange wo
 
 | Datum      | Leon    | Leart | Ajna | Levin | Rana |
 | ---------- | ------- | ----- | ---- | ----- | ---- |
-| 04.12.2026 | 210     | 165   | 200  |       | 145  |
+| 04.12.2026 | 210     | 165   | 200  | 165   | 145  |
 | 27.11.2026 | 165     | 165   | 165  | 165   | 165  |
 | 13.11.2026 | 150 + ? | 150   | 150  | 150   | 150  |
 
@@ -34,7 +34,8 @@ Zusammen gearbeitet: 30 Min. lesen, 20 Min. Pause (nicht gezählt), 15 Min. Dail
 | Ajna  | Meeting         | 25      | Daily und Retro                                                                                                     |
 | Ajna  | T3              | 140     | T3: Auftrag lesen, Thema 1 (Continuous Integration) und Thema 9 (Artifact-Repository) bearbeiten und dokumentieren. |
 | Ajna  | Nacharbeiten T3 | 35      | Dokumentation vervollständigt, abgeglichen, KI-Nachweise ergänzt und Lernjournal geschrieben.                       |
-| Levin | Meeting         | 10      | (ausfüllen)                                                                                                         |
+| Levin | Meeting         | 25      | Daily und Retro                                                                                                     |
+| Levin | #58             | 140     | T3: Auftrag lesen, Thema 3 (Continuous Testing) bearbeitet                                                          |
 | Rana  | Meeting         | 10      | (ausfüllen)                                                                                                         |
 | Leon  | #62             | 30      | Veralteten PR #31 aufgeräumt: API-Contract-Gerüst und User Stories übernommen, Merge-Strategie in D2                |
 
