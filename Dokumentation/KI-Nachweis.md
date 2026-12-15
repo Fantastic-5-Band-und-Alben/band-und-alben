@@ -140,6 +140,13 @@ _Eintrag von Leon. Andere aus dem Team ergänzen, falls sie KI genutzt haben._
 - Zweck der Nutzung: Die selbst erstellte Dokumentation sprachlich und fachlich überprüfen und korrigieren lassen.
 - Eigener Startplan ohne KI: Die Lernziele selbstständig beantworten und in einer Markdown-Datei dokumentieren.
 
+**Leart**
+
+- Auftrag: T2 DevOps-Prozesse – Teil 4 MVP und Transfer auf unser Projekt, Ergänzungen in Teil 1 und 3
+- KI-Tool: Claude
+- Zweck der Nutzung: Als Tutor zum Verstehen und bei der Recherche zum SDLC, danach meinen Text sprachlich verfeinern
+- Eigener Startplan ohne KI: Quellen selbst suchen und vergleichen, den Text zuerst von Hand schreiben
+
 ### KI-Nutzung
 
 **Levin**
@@ -156,6 +163,13 @@ _Eintrag von Leon. Andere aus dem Team ergänzen, falls sie KI genutzt haben._
 - Übernommene Vorschläge: Sprachliche Korrekturen und verständlichere Formulierungen.
 - Angepasste oder verworfene Vorschläge: Die vorgeschlagene Vergleichstabelle wurde durch Stichpunkte ersetzt.
 
+**Leart**
+
+- Promptauszug oder Kurzfassung: SDLC und MVP erklären lassen, danach meinen von Hand geschriebenen Text gegenlesen lassen
+- Wichtigste KI-Antwort: Erklärungen zum SDLC und Hinweise auf unklare Formulierungen in meinem Text
+- Übernommene Vorschläge: Sprachliche Verbesserungen
+- Angepasste oder verworfene Vorschläge: Den Inhalt und meine Beispiele zum Projekt Band und Alben habe ich selbst behalten
+
 ### Validierung
 
 **Levin**
@@ -169,6 +183,12 @@ _Eintrag von Leon. Andere aus dem Team ergänzen, falls sie KI genutzt haben._
 - Prüfung durch Quelle: Die korrigierte Dokumentation erneut durchgelesen und mit den Lernzielen abgeglichen.
 - Resultat der Prüfung: Alle Lernziele werden in der Dokumentation behandelt.
 - Korrekturen nach der Prüfung: Einzelne Formulierungen angepasst und verständlicher gestaltet.
+
+**Leart**
+
+- Prüfung durch Tests, Logs, Pipeline, Review, Screenshot oder Quelle: Meinen Text mit den Quellen in T2 abgeglichen
+- Resultat der Prüfung: Die Inhalte zu SDLC und MVP stimmen mit den Quellen überein
+- Korrekturen nach der Prüfung: Formulierungen angepasst
 
 ---
 
