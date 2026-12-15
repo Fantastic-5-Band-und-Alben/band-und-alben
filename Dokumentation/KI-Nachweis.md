@@ -54,19 +54,19 @@ _Eintrag von Leon_
 ### Eigenleistung
 
 - Was habe ich selbst entschieden? Rollen, Sprints von einer Woche, Meetings am Freitag, C# für den Band-Service, Absprache über einen API-Contract, Verteilung der Stories auf die Sprints
-- Was kann ich in einem Code-Walkthrough, Pipeline-Walkthrough oder Fachgespräch erklären? _Leon ergänzen_
+- Was kann ich in einem Code-Walkthrough, Pipeline-Walkthrough oder Fachgespräch erklären? Wie Org, Repo, Team und Rechte zusammenhängen. Warum `main` geschützt ist (kein direkter Push, nur über Pull Request), wie der Pflicht-Check vor dem Merge greift und wie unser Board aufgebaut ist
 
 ### Reflexion
 
 - Wo hat KI geholfen? Beim Lesen der vielen Unterlagen und beim schnellen Aufsetzen von Repo und Board
 - Wo war KI falsch, unvollständig oder zu allgemein? Die ersten Texte waren zu lang und zu formell, und eine Vorlage war unnötig
-- Was habe ich durch den KI-Einsatz fachlich gelernt? _Leon ergänzen_
+- Was habe ich durch den KI-Einsatz fachlich gelernt? Wie Rulesets, GitHub Actions, Team-Rechte und Projects zusammenspielen, vor allem wie ein Action-Job als Pflicht-Check mit dem Ruleset verknüpft wird
 
 ### Selbstprüfung ohne KI
 
-- Welchen Zusammenhang habe ich nach dem Schliessen des Chats selbst erklärt oder auf einen veränderten Fall angewendet? _Leon ergänzen_
-- Was gelang bereits, und wobei brauchte ich noch Unterstützung? _Leon ergänzen_
-- Was übe ich als Nächstes? _Leon ergänzen_
+- Welchen Zusammenhang habe ich nach dem Schliessen des Chats selbst erklärt oder auf einen veränderten Fall angewendet? Ich habe im Team erklärt, warum man nicht direkt auf `main` pushen kann, und selbst Rechte für Teammitglieder vergeben
+- Was gelang bereits, und wobei brauchte ich noch Unterstützung? Repo, Team-Rechte und Board liefen schon gut. Hilfe brauchte ich vor allem bei den Ruleset-Details und bei der GitHub-Actions-Datei
+- Was übe ich als Nächstes? Einen einfachen Actions-Workflow und ein Ruleset komplett ohne KI schreiben
 
 ---
 
@@ -86,7 +86,7 @@ _Eintrag von Leon. Andere aus dem Team ergänzen, falls sie KI genutzt haben._
 - Promptauszug oder Kurzfassung: „Hier meine Antworten zu Culture und Automation in meinen Worten. Grammatik anpassen, Struktur verbessern, aber es sollen meine Worte bleiben. Sag mir, was ich vergessen habe.“
 - Wichtigste KI-Antwort: Die Antwort auf „Warum ist eine Pipeline allein kein DevOps?“ trifft den Punkt der Unterlage nicht. Automation umfasst mehr als Tests (Artefakte, Deployment, Monitoring). Die wöchentlichen Releases bei TechNova sind das stärkste Beispiel. Bei Lean und The Three Ways fehlt noch der Bezug zu TechNova.
 - Übernommene Vorschläge: Lücken selbst ergänzt (Fehler werden mitautomatisiert, Deployment und Monitoring, wöchentliche Releases, Rolle des Managements)
-- Angepasste oder verworfene Vorschläge: _Leon ergänzen_
+- Angepasste oder verworfene Vorschläge: Zu allgemeine Lehrbuch-Beispiele habe ich gestrichen oder angepasst, wenn sie nicht zu TechNova gepasst haben
 
 ### Validierung
 
@@ -97,19 +97,19 @@ _Eintrag von Leon. Andere aus dem Team ergänzen, falls sie KI genutzt haben._
 ### Eigenleistung
 
 - Was habe ich selbst entschieden? Inhalt und Beispiele meiner Abschnitte, Aufteilung im Team. Die KI hat nur Grammatik und Satzstellung überarbeitet.
-- Was kann ich in einem Code-Walkthrough, Pipeline-Walkthrough oder Fachgespräch erklären? _Leon ergänzen_
+- Was kann ich in einem Code-Walkthrough, Pipeline-Walkthrough oder Fachgespräch erklären? CALMS und warum eine Pipeline allein noch kein DevOps ist. An Beispielen kann ich zeigen, was Culture und Automation bei TechNova konkret bedeuten
 
 ### Reflexion
 
 - Wo hat KI geholfen? Beim Finden von Lücken in meinen Antworten
-- Wo war KI falsch, unvollständig oder zu allgemein? _Leon ergänzen_
-- Was habe ich durch den KI-Einsatz fachlich gelernt? _Leon ergänzen_
+- Wo war KI falsch, unvollständig oder zu allgemein? Bei TechNova oft zu allgemein. Sie hat Automation stark in den Fokus gestellt, statt auch Zusammenarbeit und Verantwortung zu zeigen
+- Was habe ich durch den KI-Einsatz fachlich gelernt? Wie alle fünf CALMS-Bereiche zusammenhängen und dass DevOps nicht nur aus Tools besteht
 
 ### Selbstprüfung ohne KI
 
-- Welchen Zusammenhang habe ich nach dem Schliessen des Chats selbst erklärt oder auf einen veränderten Fall angewendet? _Leon ergänzen (z. B. nach dem FG1)_
-- Was gelang bereits, und wobei brauchte ich noch Unterstützung? _Leon ergänzen_
-- Was übe ich als Nächstes? _Leon ergänzen_
+- Welchen Zusammenhang habe ich nach dem Schliessen des Chats selbst erklärt oder auf einen veränderten Fall angewendet? Im FG1 habe ich ohne KI erklärt, warum eine Pipeline allein noch kein DevOps ist, und eigene Beispiele für TechNova gebracht
+- Was gelang bereits, und wobei brauchte ich noch Unterstützung? CALMS und die Beispiele zu TechNova liefen schon gut. Hilfe brauchte ich noch dabei, Culture und Sharing knapp und klar abzugrenzen
+- Was übe ich als Nächstes? Alle fünf CALMS-Buchstaben frei und mit je einem konkreten TechNova-Beispiel erklären
 
 ### Ergänzung Levin (Lean)
 

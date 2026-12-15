@@ -319,7 +319,7 @@ Bei uns war es früher ein Multirepo. Wegen KI wurde es zu einem Monorepo umgeba
 
 - https://www.thoughtworks.com/insights/blog/agile-engineering-practices/monorepo-vs-multirepo
 - Eigene Erfahrung aus dem Betrieb
-- …
+- https://www.atlassian.com/git/tutorials/monorepos
 
 ## 9. Was ist ein Artifact-Repository und welche Aufgaben erfüllt es?
 
