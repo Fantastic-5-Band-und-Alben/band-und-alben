@@ -262,7 +262,7 @@ _Ergänzung von Levin (Thema 3)_
 
 - Auftrag: T3 Continuous Integration, Thema 3 (Continuous Testing)
 - KI-Tool: Claude
-- Zweck der Nutzung: Unterfragen erklären lassen, Gliederung und Quellenvorschläge zu den drei Fragen, meinen Entwurf mit unserem Projekt abgleichen, Rechtschreibung und Grammatik prüfen
+- Zweck der Nutzung: Unterfragen erklären, Hilfe bei der Gliederung, Entwurf mit dem Projekt abgleichen, Grammatik
 - Eigener Startplan ohne KI: Auftrag gelesen und eigene Notizen gemacht
 
 ### KI-Nutzung
@@ -280,13 +280,13 @@ _Ergänzung von Levin (Thema 3)_
 
 ### Eigenleistung
 
-- Was habe ich selbst entschieden? Aufbau, Beispiele und Quellenauswahl
+- Was habe ich selbst entschieden? Text, Beispiele und Quellenauswahl. Die Gliederung habe ich mit Hilfe der KI gemacht.
 - Was kann ich in einem Code-Walkthrough, Pipeline-Walkthrough oder Fachgespräch erklären? Alle Themen meines Abschnitts: Unterschied zu traditionellem Testen, Rolle im Entwicklungszyklus, Testarten und Wirksamkeit, Bezug zu unserem Projekt
 
 ### Reflexion
 
 - Wo hat KI geholfen? Beim Verstehen der Unterfragen und beim Abgleich mit dem Projekt
-- Wo war KI falsch, unvollständig oder zu allgemein?
+- Wo war KI falsch, unvollständig oder zu allgemein? Ein Link war falsch und musste ersetzt werden.
 - Was habe ich durch den KI-Einsatz fachlich gelernt? Unterschied zu traditionellem Testen, Rolle im Entwicklungszyklus, Testarten und Wirksamkeit sowie der Bezug zu unserem Projekt
 
 ---
