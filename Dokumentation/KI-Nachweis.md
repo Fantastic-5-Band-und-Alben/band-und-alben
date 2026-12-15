@@ -170,6 +170,21 @@ _Eintrag von Leon. Andere aus dem Team ergänzen, falls sie KI genutzt haben._
 - Resultat der Prüfung: Alle Lernziele werden in der Dokumentation behandelt.
 - Korrekturen nach der Prüfung: Einzelne Formulierungen angepasst und verständlicher gestaltet.
 
+### Eigenleistung
+
+**Levin**
+
+- Was habe ich selbst entschieden? Eigenes Bild statt einer fremden Grafik, IBM als Quelle, wo das Bild im Text steht
+- Was kann ich in einem Code-Walkthrough, Pipeline-Walkthrough oder Fachgespräch erklären? Die acht Phasen des DevOps-Kreislaufs und warum er als liegende Acht gezeigt wird
+
+### Reflexion
+
+**Levin**
+
+- Wo hat KI geholfen? Beim Erstellen des Bildes
+- Wo war KI falsch, unvollständig oder zu allgemein? Die Pfeilrichtungen waren zuerst falsch
+- Was habe ich durch den KI-Einsatz fachlich gelernt? Die Phasen und ihre Reihenfolge im DevOps-Lifecycle, und dass man fremde Grafiken nicht einfach übernehmen darf
+
 ---
 
 ## T3 – Continuous Integration
