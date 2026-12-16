@@ -188,7 +188,20 @@ _Eintrag von Leon. Andere aus dem Team ergänzen, falls sie KI genutzt haben._
 
 - Prüfung durch Tests, Logs, Pipeline, Review, Screenshot oder Quelle: Meinen Text mit den Quellen in T2 abgeglichen
 - Resultat der Prüfung: Die Inhalte zu SDLC und MVP stimmen mit den Quellen überein
-- Korrekturen nach der Prüfung: Formulierungen angepasst
+- Korrekturen nach der Prüfung: Formulierungen angepasst. Nach dem Review den Satz zur fehlenden Quelle angepasst (die Zuordnung zu den Phasen ist meine eigene Überlegung) und „Suche und Design“ beim MVP korrigiert, weil wir eine API ohne Frontend bauen
+
+### Eigenleistung
+
+**Leart**
+
+- Was habe ich selbst entschieden? Welche Quellen ich nehme, den Text zu MVP und Transfer von Hand geschrieben und das MVP-Beispiel für Band und Alben (eine Band anlegen und anzeigen) selbst gewählt
+
+### Reflexion
+
+**Leart**
+
+- Wo hat KI geholfen? Beim Verstehen des SDLC und beim Verbessern meiner Formulierungen
+- Was habe ich durch den KI-Einsatz fachlich gelernt? Dass ein MVP kein halbes Produkt ist, sondern ein Prozess mit Feedbackschleifen. Und dass ich Quellen direkt beim Schreiben eintragen sollte und nicht erst später
 
 ---
 
