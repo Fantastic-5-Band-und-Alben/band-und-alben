@@ -8,6 +8,12 @@ Das ist die **einzige Datei** für unsere KI-Nutzung. Ein separates Prompt-Log g
 - Wenn mehrere Personen an einer Abgabe mit KI gearbeitet haben, ergänzt jede Person den Eintrag dieser Abgabe.
 - Ohne KI: In der Tabelle „Nein – keine KI verwendet“ eintragen. Der Verständnisnachweis im Fachgespräch gilt trotzdem.
 
+**Bevor du deinen Eintrag machst**
+
+1. Die [Vorlage ganz unten](#vorlage-offizielles-template-pro-abgabe-kopieren) kopieren, nicht den Eintrag über dir. Der kann selbst unvollständig sein.
+2. Alle Abschnitte ausfüllen: KI-Nachweis, KI-Nutzung, Validierung, Eigenleistung, Reflexion, Selbstprüfung ohne KI. Am häufigsten fehlen „Was kann ich … erklären?“ und „Wo war KI falsch …?“.
+3. Die Feldnamen nicht ändern, auch nicht durch die KI. Die Antworten schreibst du selbst, in deinen Worten.
+
 | Abgabe                    | KI verwendet? | Eintrag                                    |
 | ------------------------- | ------------- | ------------------------------------------ |
 | P1 Infrastruktur          | Ja            | [P1](#p1--projekt-setup-und-infrastruktur) |
@@ -170,6 +176,21 @@ _Eintrag von Leon. Andere aus dem Team ergänzen, falls sie KI genutzt haben._
 - Resultat der Prüfung: Alle Lernziele werden in der Dokumentation behandelt.
 - Korrekturen nach der Prüfung: Einzelne Formulierungen angepasst und verständlicher gestaltet.
 
+### Eigenleistung
+
+**Levin**
+
+- Was habe ich selbst entschieden? Eigenes Bild statt einer fremden Grafik, IBM als Quelle, wo das Bild im Text steht
+- Was kann ich in einem Code-Walkthrough, Pipeline-Walkthrough oder Fachgespräch erklären? Die acht Phasen des DevOps-Kreislaufs und warum er als liegende Acht gezeigt wird
+
+### Reflexion
+
+**Levin**
+
+- Wo hat KI geholfen? Beim Erstellen des Bildes
+- Wo war KI falsch, unvollständig oder zu allgemein? Die Pfeilrichtungen waren zuerst falsch
+- Was habe ich durch den KI-Einsatz fachlich gelernt? Die Phasen und ihre Reihenfolge im DevOps-Lifecycle, und dass man fremde Grafiken nicht einfach übernehmen darf
+
 ---
 
 ## T3 – Continuous Integration
@@ -282,6 +303,39 @@ Was habe ich selbst entschieden? Was ich unter Thema 2 und 7 schreibe. Alle Text
 
 - Wo hat KI geholfen? Bei der Klärung der Aufgabenstellung und der Analyse unseres Repositorys.
 - Was habe ich durch den KI-Einsatz fachlich gelernt? Dass unsere Merge-Strategie nicht konsequent umgesetzt wird und festgelegte Regeln nur wirksam sind, wenn sie vom gesamten Team eingehalten werden.
+
+_Ergänzung von Levin (Thema 3)_
+
+### KI-Nachweis
+
+- Auftrag: T3 Continuous Integration, Thema 3 (Continuous Testing)
+- KI-Tool: Claude
+- Zweck der Nutzung: Unterfragen erklären, Hilfe bei der Gliederung, Entwurf mit dem Projekt abgleichen, Grammatik
+- Eigener Startplan ohne KI: Auftrag gelesen und eigene Notizen gemacht
+
+### KI-Nutzung
+
+- Promptauszug oder Kurzfassung: „Analysiere Thema 3 und gib mir einen Guide.“ Danach: „Analysiere, ob mein Text anhand unseres Projekts stimmt.“
+- Wichtigste KI-Antwort: Der Entwurf passt zu P2, #30 und dem Pflicht-Check. Der GitHub-Link war falsch, und das End-to-End-Beispiel war dasselbe wie der Integrationstest #30.
+- Übernommene Vorschläge: Gliederung nach den drei Fragen, Rechtschreibung, Grammatik und Umformulierungen, korrigierter GitHub-Link, klare Trennung von Integrationstest (#30) und End-to-End-Test, #30 als geplant formuliert
+- Angepasste oder verworfene Vorschläge: Übernommen wurden nur die Gliederung, Rechtschreibung, Grammatik und Umformulierungen sowie die Korrekturen aus der Prüfung (Link, Trennung Integrations- und End-to-End-Test, #30 als geplant). Den Text und die Beispiele habe ich selbst geschrieben. Weitere Vorschläge habe ich nicht übernommen.
+
+### Validierung
+
+- Prüfung durch Tests, Logs, Pipeline, Review, Screenshot oder Quelle: Die drei Quellen-Links aufgerufen, Aussagen mit User_Stories.md, Applikation_Technologie.md, Issue #30 und dem Pflicht-Check-Workflow abgeglichen
+- Resultat der Prüfung: Der GitHub-Docs-Link war falsch, die Aussagen zu P2, #30, GitHub Actions in P3 und zum Pflicht-Check stimmen
+- Korrekturen nach der Prüfung: Link ersetzt, Absatz zum Integrationstest angepasst, neuer Absatz zum End-to-End-Test, altes End-to-End-Beispiel gestrichen
+
+### Eigenleistung
+
+- Was habe ich selbst entschieden? Text, Beispiele und Quellenauswahl. Die Gliederung habe ich mit Hilfe der KI gemacht.
+- Was kann ich in einem Code-Walkthrough, Pipeline-Walkthrough oder Fachgespräch erklären? Alle Themen meines Abschnitts: Unterschied zu traditionellem Testen, Rolle im Entwicklungszyklus, Testarten und Wirksamkeit, Bezug zu unserem Projekt
+
+### Reflexion
+
+- Wo hat KI geholfen? Beim Verstehen der Unterfragen und beim Abgleich mit dem Projekt
+- Wo war KI falsch, unvollständig oder zu allgemein? Ein Link war falsch und musste ersetzt werden.
+- Was habe ich durch den KI-Einsatz fachlich gelernt? Unterschied zu traditionellem Testen, Rolle im Entwicklungszyklus, Testarten und Wirksamkeit sowie der Bezug zu unserem Projekt
 
 ---
 
