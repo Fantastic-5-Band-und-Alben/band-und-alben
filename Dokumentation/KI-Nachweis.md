@@ -303,6 +303,11 @@ _Ergänzung von Ajna (Thema 1 und 9)_
 - Prüfung durch Review: Die Dokumentation nochmals durchgelesen und mit der Aufgabenstellung und den Bewertungskriterien abgeglichen.
 - Korrekturen nach der Prüfung: Einzelne Formulierungen angepasst.
 
+### Eigenleistung
+
+- Was habe ich selbst entschieden? Ich habe die Inhalte zu Continuous Integration und Artifact-Repositories selbstständig erarbeitet und den gesamten Text zuerst in meinen eigenen Worten geschrieben.
+- Was habe ich durch den KI-Einsatz fachlich gelernt? Was Continuous Integration ist, wie sie in unserem Projekt eingesetzt wird, welche Aufgaben ein Artifact-Repository erfüllt und warum es für eine CI/CD-Pipeline wichtig ist.
+
 ### Reflexion
 
 - Wo hat KI geholfen? Bei der sprachlichen Korrektur und der Überprüfung der Vollständigkeit.
@@ -311,27 +316,32 @@ _Ergänzung von Ajna (Thema 1 und 9)_
 _Ergänzung von Rana (Thema 2 und 7)_
 
 ### KI-Nachweis
+
 - Auftrag: T3 – Continuous Integration, Thema 2 (Vor- und Nachteile von CI) und Thema 7 (Semantic Versioning)
 - KI-Tool: ChatGPT
 - Zweck der Nutzung: Unterstützung beim Verständnis der Theorie, bei der Quellensuche, der sprachlichen Korrektur und der Prüfung auf Vollständigkeit.
 - Eigener Startplan ohne KI: Die Aufgabenstellung durchlesen und die beiden Themen selbstständig erarbeiten.
 
 ### KI-Nutzung
+
 - Promptauszug oder Kurzfassung: Gib mir Quellen zu den Vor- und Nachteilen von CI und Semantic Versioning. Überarbeite die Grammatik meiner Texte.
 - Wichtigste KI-Antwort: Vorschläge für passende Quellen zu meinen Themen.
 - Übernommene Vorschläge: Quellenangaben, fachliche Informationen und sprachliche Korrekturen.
 - Angepasste oder verworfene Vorschläge: Keine.
 
 ### Validierung
+
 - Prüfung durch Tests, Logs, Pipeline, Review, Screenshot oder Quelle: Die von ChatGPT vorgeschlagene Quelle von Atlassian selbst geöffnet, gelesen und mit meinen Inhalten verglichen. Zusätzlich die Dokumentation mit der Aufgabenstellung abgeglichen.
 - Resultat der Prüfung: Die Quelle war geeignet und die überprüften Informationen waren korrekt.
 - Korrekturen nach der Prüfung: Einzelne fachliche Inhalte korrigiert.
 
 ### Eigenleistung
+
 - Was habe ich selbst entschieden? Welche Inhalte und Beispiele ich für Thema 2 und 7 verwende. Die Texte und den Projektbezug habe ich selbst erarbeitet.
 - Was kann ich in einem Code-Walkthrough, Pipeline-Walkthrough oder Fachgespräch erklären? Die Vor- und Nachteile von CI sowie die Funktionsweise von Semantic Versioning.
 
 ### Reflexion
+
 - Wo hat KI geholfen? Bei der Quellensuche, beim Verständnis der Theorie und bei der sprachlichen Korrektur meiner Texte.
 - Wo war KI falsch, unvollständig oder zu allgemein? Mir sind keine solchen Antworten aufgefallen.
 - Was habe ich durch den KI-Einsatz fachlich gelernt? Ich habe die Funktionsweise von CI und Semantic Versioning besser verstanden und gelernt, wofür beides eingesetzt wird.
@@ -384,14 +394,15 @@ _Eintrag von Leon (11.12.2026)_
 
 ### KI-Nutzung
 
-- Promptauszug oder Kurzfassung: „Haben wir D1 erreicht?“ 
+- Promptauszug oder Kurzfassung: „Haben wir D1 erreicht?“
 - Wichtigste KI-Antwort: D1 verlangt nur einen Ordner mit einer Datei pro Thema. Bewertet wird aber der Inhalt, und bei Applikation/Technologie fehlte noch einiges.
 - Übernommene Vorschläge: ASP.NET Core, Express, PostgreSQL mit einer eigenen Datenbank.
 - Angepasste oder verworfene Vorschläge: Die Dauer für den Austausch am Mittwoch steht auf „nach Bedarf“, weil wir keine feste Dauer haben.
 
 ### Validierung
 
-- Prüfung durch Tests, Logs, Pipeline, Review, Screenshot oder Quelle: Anforderungen aus dem Kursmaterial (D1, D2) mit den Texten abgeglichen. Die Angaben zu unseren Merges (#66, #67, #69) und den Repo-Einstellungen auf GitHub nachgeschaut. Das Git-Diagramm wurde mit dem Mermaid-Parser geprüft. 
+- Prüfung durch Tests, Logs, Pipeline, Review, Screenshot oder Quelle: Anforderungen aus dem Kursmaterial (D1, D2) mit den Texten abgeglichen. Die Angaben zu unseren Merges (#66, #67, #69) und den Repo-Einstellungen auf GitHub nachgeschaut. Das Git-Diagramm wurde mit dem Mermaid-Parser geprüft.
+
 ### Eigenleistung
 
 - Was habe ich selbst entschieden? Die Sprachen pro Service, wer in welchem Team ist, die Meeting-Rollen, den Austausch am Mittwoch, welche Vorschläge wir übernehmen
@@ -449,4 +460,3 @@ _Eintrag von …_
 - Was gelang bereits, und wobei brauchte ich noch Unterstützung?
 - Was übe ich als Nächstes?
 ```
-
