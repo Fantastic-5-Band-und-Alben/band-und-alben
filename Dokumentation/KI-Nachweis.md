@@ -259,32 +259,30 @@ _Ergänzung von Ajna (Thema 1 und 9)_
 _Ergänzung von Rana (Thema 2 und 7)_
 
 ### KI-Nachweis
-
 - Auftrag: T3 – Continuous Integration, Thema 2 (Vor- und Nachteile von CI) und Thema 7 (Semantic Versioning)
 - KI-Tool: ChatGPT
-- Zweck der Nutzung: Unterstützung beim Verständnis der theoretischen Inhalte, bei der Quellensuche sowie bei der sprachlichen Überarbeitung und Kontrolle der Dokumentation.
-Eigener Startplan ohne KI: Die im Berufsalltag kennengelernten Repository-Strukturen vergleichen und daraus eine passende Lösung für unser Gruppenprojekt ableiten.
+- Zweck der Nutzung: Unterstützung beim Verständnis der Theorie, bei der Quellensuche, der sprachlichen Korrektur und der Prüfung auf Vollständigkeit.
+- Eigener Startplan ohne KI: Die Aufgabenstellung durchlesen und die beiden Themen selbstständig erarbeiten.
 
 ### KI-Nutzung
-
-- Promptauszug oder Kurzfassung: "Korrigiere mir die Schreibfehler und gib mir das zurück was ich verbessern soll", 
-- Wichtigste KI-Antwort: Hinweise zur Verbesserung der Verständlichkeit und zur Überprüfung fehlender Inhalte
-- Übernommene Vorschläge: Sprachliche Optimierung meiner selbst verfassten Texte hinsichtlich Verständlichkeit, Grammatik und Lesefluss.
-- Angepasste oder verworfene Vorschläge: Für die Besprechung am Mittwoch wurde bewusst kein festes Zeitfenster definiert, damit die Dauer flexibel an den Gesprächsbedarf angepasst werden kann.
+- Promptauszug oder Kurzfassung: Gib mir Quellen zu den Vor- und Nachteilen von CI und Semantic Versioning. Überarbeite die Grammatik meiner Texte.
+- Wichtigste KI-Antwort: Vorschläge für passende Quellen zu meinen Themen.
+- Übernommene Vorschläge: Quellenangaben, fachliche Informationen und sprachliche Korrekturen.
+- Angepasste oder verworfene Vorschläge: Keine.
 
 ### Validierung
-
-- Resultat der Prüfung: Die erarbeiteten Inhalte erneut überprüft und mit den vorgegebenen Anforderungen verglichen.
-- Korrekturen nach der Prüfung: Die von der KI aufgezeigten unklaren Formulierungen selbstständig überarbeitet und verständlicher gestaltet.
+- Prüfung durch Tests, Logs, Pipeline, Review, Screenshot oder Quelle: Die von ChatGPT vorgeschlagene Quelle von Atlassian selbst geöffnet, gelesen und mit meinen Inhalten verglichen. Zusätzlich die Dokumentation mit der Aufgabenstellung abgeglichen.
+- Resultat der Prüfung: Die Quelle war geeignet und die überprüften Informationen waren korrekt.
+- Korrekturen nach der Prüfung: Einzelne fachliche Inhalte korrigiert.
 
 ### Eigenleistung
-
-Was habe ich selbst entschieden? Was ich unter Thema 2 und 7 schreibe. Alle Texte habe ich selbst verfasst und KI lediglich zur Korrektur von Satzbau und Rechtschreibung verwendet.
+- Was habe ich selbst entschieden? Welche Inhalte und Beispiele ich für Thema 2 und 7 verwende. Die Texte und den Projektbezug habe ich selbst erarbeitet.
+- Was kann ich in einem Code-Walkthrough, Pipeline-Walkthrough oder Fachgespräch erklären? Die Vor- und Nachteile von CI sowie die Funktionsweise von Semantic Versioning.
 
 ### Reflexion
-
-- Wo hat KI geholfen? Beim Verbessern der Formulierungen und beim Abgleich der Inhalte mit den vorgegebenen Anforderungen..
-- Was habe ich durch den KI-Einsatz fachlich gelernt? Dass unsere Merge-Strategie nicht konsequent umgesetzt wird und festgelegte Regeln nur wirksam sind, wenn sie vom gesamten Team eingehalten werden.
+- Wo hat KI geholfen? Bei der Quellensuche, beim Verständnis der Theorie und bei der sprachlichen Korrektur meiner Texte.
+- Wo war KI falsch, unvollständig oder zu allgemein? Mir sind keine solchen Antworten aufgefallen.
+- Was habe ich durch den KI-Einsatz fachlich gelernt? Ich habe die Funktionsweise von CI und Semantic Versioning besser verstanden und gelernt, wofür beides eingesetzt wird.
 
 ---
 
