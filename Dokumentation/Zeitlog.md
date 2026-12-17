@@ -31,7 +31,7 @@ Zusammen gearbeitet: 15 Min. Daily, 9:00–11:30 und 13:00–14:00 Arbeit, 15 Mi
 | Leon | D1      | 150     | D1 geprüft, Technologieentscheid mit Architektur und Risiken festgehalten, D3 ergänzt (Rollen, Austausch am Mittwoch, Weg einer Anforderung, FG1), PR #69, Review von PR #68 |
 | Leon | D2      | 60      | D2 erste Fassung: Branching-Strategie und Semantic Versioning, Zeitlog und KI-Nachweis                                                                           |
 | Rana  | Meeting         | 30      | Daily und Retro                                                                                            |
-| Rana  | D1 und D2         | 160     | Architektur für D1 erarbeitet, Branching-Strategie für D2 besprochen sowie die Anwendung von Semantic Versioning für unser Projekt untersucht.|
+| Rana  | D1 und D2         | 160     | Technologieentscheid erarbeitet, Architektur besprochen, Branching-Strategie recherchiert, Quellen gesucht und Dokumentation überarbeitet.|
 
 ## 04.12.2026
 
