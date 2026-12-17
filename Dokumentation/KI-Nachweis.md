@@ -284,8 +284,8 @@ _Ergänzung von Levin (Thema 3)_
 
 - Promptauszug oder Kurzfassung: „Analysiere Thema 3 und gib mir einen Guide.“ Danach: „Analysiere, ob mein Text anhand unseres Projekts stimmt.“
 - Wichtigste KI-Antwort: Der Entwurf passt zu P2, #30 und dem Pflicht-Check. Der GitHub-Link war falsch, und das End-to-End-Beispiel war dasselbe wie der Integrationstest #30.
-- Übernommene Vorschläge: Rechtschreibung, Grammatik und Umformulierungen, korrigierter GitHub-Link, klare Trennung von Integrationstest (#30) und End-to-End-Test, #30 als geplant formuliert
-- Angepasste oder verworfene Vorschläge: Übernommen wurden nur Rechtschreibung, Grammatik und Umformulierungen sowie die Korrekturen aus der Prüfung (Link, Trennung Integrations- und End-to-End-Test, #30 als geplant). Weitere Vorschläge habe ich nicht übernommen.
+- Übernommene Vorschläge: Gliederung nach den drei Fragen, Rechtschreibung, Grammatik und Umformulierungen, korrigierter GitHub-Link, klare Trennung von Integrationstest (#30) und End-to-End-Test, #30 als geplant formuliert
+- Angepasste oder verworfene Vorschläge: Übernommen wurden nur die Gliederung, Rechtschreibung, Grammatik und Umformulierungen sowie die Korrekturen aus der Prüfung (Link, Trennung Integrations- und End-to-End-Test, #30 als geplant). Den Text und die Beispiele habe ich selbst geschrieben. Weitere Vorschläge habe ich nicht übernommen.
 
 ### Validierung
 
