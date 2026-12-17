@@ -8,6 +8,12 @@ Das ist die **einzige Datei** für unsere KI-Nutzung. Ein separates Prompt-Log g
 - Wenn mehrere Personen an einer Abgabe mit KI gearbeitet haben, ergänzt jede Person den Eintrag dieser Abgabe.
 - Ohne KI: In der Tabelle „Nein – keine KI verwendet“ eintragen. Der Verständnisnachweis im Fachgespräch gilt trotzdem.
 
+**Bevor du deinen Eintrag machst**
+
+1. Die [Vorlage ganz unten](#vorlage-offizielles-template-pro-abgabe-kopieren) kopieren, nicht den Eintrag über dir. Der kann selbst unvollständig sein.
+2. Alle Abschnitte ausfüllen: KI-Nachweis, KI-Nutzung, Validierung, Eigenleistung, Reflexion, Selbstprüfung ohne KI. Am häufigsten fehlen „Was kann ich … erklären?“ und „Wo war KI falsch …?“.
+3. Die Feldnamen nicht ändern, auch nicht durch die KI. Die Antworten schreibst du selbst, in deinen Worten.
+
 | Abgabe                    | KI verwendet? | Eintrag                                    |
 | ------------------------- | ------------- | ------------------------------------------ |
 | P1 Infrastruktur          | Ja            | [P1](#p1--projekt-setup-und-infrastruktur) |
@@ -54,19 +60,19 @@ _Eintrag von Leon_
 ### Eigenleistung
 
 - Was habe ich selbst entschieden? Rollen, Sprints von einer Woche, Meetings am Freitag, C# für den Band-Service, Absprache über einen API-Contract, Verteilung der Stories auf die Sprints
-- Was kann ich in einem Code-Walkthrough, Pipeline-Walkthrough oder Fachgespräch erklären? _Leon ergänzen_
+- Was kann ich in einem Code-Walkthrough, Pipeline-Walkthrough oder Fachgespräch erklären? Wie Org, Repo, Team und Rechte zusammenhängen. Warum `main` geschützt ist (kein direkter Push, nur über Pull Request), wie der Pflicht-Check vor dem Merge greift und wie unser Board aufgebaut ist
 
 ### Reflexion
 
 - Wo hat KI geholfen? Beim Lesen der vielen Unterlagen und beim schnellen Aufsetzen von Repo und Board
 - Wo war KI falsch, unvollständig oder zu allgemein? Die ersten Texte waren zu lang und zu formell, und eine Vorlage war unnötig
-- Was habe ich durch den KI-Einsatz fachlich gelernt? _Leon ergänzen_
+- Was habe ich durch den KI-Einsatz fachlich gelernt? Wie Rulesets, GitHub Actions, Team-Rechte und Projects zusammenspielen, vor allem wie ein Action-Job als Pflicht-Check mit dem Ruleset verknüpft wird
 
 ### Selbstprüfung ohne KI
 
-- Welchen Zusammenhang habe ich nach dem Schliessen des Chats selbst erklärt oder auf einen veränderten Fall angewendet? _Leon ergänzen_
-- Was gelang bereits, und wobei brauchte ich noch Unterstützung? _Leon ergänzen_
-- Was übe ich als Nächstes? _Leon ergänzen_
+- Welchen Zusammenhang habe ich nach dem Schliessen des Chats selbst erklärt oder auf einen veränderten Fall angewendet? Ich habe im Team erklärt, warum man nicht direkt auf `main` pushen kann, und selbst Rechte für Teammitglieder vergeben
+- Was gelang bereits, und wobei brauchte ich noch Unterstützung? Repo, Team-Rechte und Board liefen schon gut. Hilfe brauchte ich vor allem bei den Ruleset-Details und bei der GitHub-Actions-Datei
+- Was übe ich als Nächstes? Einen einfachen Actions-Workflow und ein Ruleset komplett ohne KI schreiben
 
 ---
 
@@ -86,7 +92,7 @@ _Eintrag von Leon. Andere aus dem Team ergänzen, falls sie KI genutzt haben._
 - Promptauszug oder Kurzfassung: „Hier meine Antworten zu Culture und Automation in meinen Worten. Grammatik anpassen, Struktur verbessern, aber es sollen meine Worte bleiben. Sag mir, was ich vergessen habe.“
 - Wichtigste KI-Antwort: Die Antwort auf „Warum ist eine Pipeline allein kein DevOps?“ trifft den Punkt der Unterlage nicht. Automation umfasst mehr als Tests (Artefakte, Deployment, Monitoring). Die wöchentlichen Releases bei TechNova sind das stärkste Beispiel. Bei Lean und The Three Ways fehlt noch der Bezug zu TechNova.
 - Übernommene Vorschläge: Lücken selbst ergänzt (Fehler werden mitautomatisiert, Deployment und Monitoring, wöchentliche Releases, Rolle des Managements)
-- Angepasste oder verworfene Vorschläge: _Leon ergänzen_
+- Angepasste oder verworfene Vorschläge: Zu allgemeine Lehrbuch-Beispiele habe ich gestrichen oder angepasst, wenn sie nicht zu TechNova gepasst haben
 
 ### Validierung
 
@@ -97,19 +103,19 @@ _Eintrag von Leon. Andere aus dem Team ergänzen, falls sie KI genutzt haben._
 ### Eigenleistung
 
 - Was habe ich selbst entschieden? Inhalt und Beispiele meiner Abschnitte, Aufteilung im Team. Die KI hat nur Grammatik und Satzstellung überarbeitet.
-- Was kann ich in einem Code-Walkthrough, Pipeline-Walkthrough oder Fachgespräch erklären? _Leon ergänzen_
+- Was kann ich in einem Code-Walkthrough, Pipeline-Walkthrough oder Fachgespräch erklären? CALMS und warum eine Pipeline allein noch kein DevOps ist. An Beispielen kann ich zeigen, was Culture und Automation bei TechNova konkret bedeuten
 
 ### Reflexion
 
 - Wo hat KI geholfen? Beim Finden von Lücken in meinen Antworten
-- Wo war KI falsch, unvollständig oder zu allgemein? _Leon ergänzen_
-- Was habe ich durch den KI-Einsatz fachlich gelernt? _Leon ergänzen_
+- Wo war KI falsch, unvollständig oder zu allgemein? Bei TechNova oft zu allgemein. Sie hat Automation stark in den Fokus gestellt, statt auch Zusammenarbeit und Verantwortung zu zeigen
+- Was habe ich durch den KI-Einsatz fachlich gelernt? Wie alle fünf CALMS-Bereiche zusammenhängen und dass DevOps nicht nur aus Tools besteht
 
 ### Selbstprüfung ohne KI
 
-- Welchen Zusammenhang habe ich nach dem Schliessen des Chats selbst erklärt oder auf einen veränderten Fall angewendet? _Leon ergänzen (z. B. nach dem FG1)_
-- Was gelang bereits, und wobei brauchte ich noch Unterstützung? _Leon ergänzen_
-- Was übe ich als Nächstes? _Leon ergänzen_
+- Welchen Zusammenhang habe ich nach dem Schliessen des Chats selbst erklärt oder auf einen veränderten Fall angewendet? Im FG1 habe ich ohne KI erklärt, warum eine Pipeline allein noch kein DevOps ist, und eigene Beispiele für TechNova gebracht
+- Was gelang bereits, und wobei brauchte ich noch Unterstützung? CALMS und die Beispiele zu TechNova liefen schon gut. Hilfe brauchte ich noch dabei, Culture und Sharing knapp und klar abzugrenzen
+- Was übe ich als Nächstes? Alle fünf CALMS-Buchstaben frei und mit je einem konkreten TechNova-Beispiel erklären
 
 ### Ergänzung Levin (Lean)
 
@@ -169,6 +175,21 @@ _Eintrag von Leon. Andere aus dem Team ergänzen, falls sie KI genutzt haben._
 - Prüfung durch Quelle: Die korrigierte Dokumentation erneut durchgelesen und mit den Lernzielen abgeglichen.
 - Resultat der Prüfung: Alle Lernziele werden in der Dokumentation behandelt.
 - Korrekturen nach der Prüfung: Einzelne Formulierungen angepasst und verständlicher gestaltet.
+
+### Eigenleistung
+
+**Levin**
+
+- Was habe ich selbst entschieden? Eigenes Bild statt einer fremden Grafik, IBM als Quelle, wo das Bild im Text steht
+- Was kann ich in einem Code-Walkthrough, Pipeline-Walkthrough oder Fachgespräch erklären? Die acht Phasen des DevOps-Kreislaufs und warum er als liegende Acht gezeigt wird
+
+### Reflexion
+
+**Levin**
+
+- Wo hat KI geholfen? Beim Erstellen des Bildes
+- Wo war KI falsch, unvollständig oder zu allgemein? Die Pfeilrichtungen waren zuerst falsch
+- Was habe ich durch den KI-Einsatz fachlich gelernt? Die Phasen und ihre Reihenfolge im DevOps-Lifecycle, und dass man fremde Grafiken nicht einfach übernehmen darf
 
 ---
 
@@ -283,6 +304,39 @@ _Ergänzung von Rana (Thema 2 und 7)_
 - Wo hat KI geholfen? Bei der Quellensuche, beim Verständnis der Theorie und bei der sprachlichen Korrektur meiner Texte.
 - Wo war KI falsch, unvollständig oder zu allgemein? Mir sind keine solchen Antworten aufgefallen.
 - Was habe ich durch den KI-Einsatz fachlich gelernt? Ich habe die Funktionsweise von CI und Semantic Versioning besser verstanden und gelernt, wofür beides eingesetzt wird.
+
+_Ergänzung von Levin (Thema 3)_
+
+### KI-Nachweis
+
+- Auftrag: T3 Continuous Integration, Thema 3 (Continuous Testing)
+- KI-Tool: Claude
+- Zweck der Nutzung: Unterfragen erklären, Hilfe bei der Gliederung, Entwurf mit dem Projekt abgleichen, Grammatik
+- Eigener Startplan ohne KI: Auftrag gelesen und eigene Notizen gemacht
+
+### KI-Nutzung
+
+- Promptauszug oder Kurzfassung: „Analysiere Thema 3 und gib mir einen Guide.“ Danach: „Analysiere, ob mein Text anhand unseres Projekts stimmt.“
+- Wichtigste KI-Antwort: Der Entwurf passt zu P2, #30 und dem Pflicht-Check. Der GitHub-Link war falsch, und das End-to-End-Beispiel war dasselbe wie der Integrationstest #30.
+- Übernommene Vorschläge: Gliederung nach den drei Fragen, Rechtschreibung, Grammatik und Umformulierungen, korrigierter GitHub-Link, klare Trennung von Integrationstest (#30) und End-to-End-Test, #30 als geplant formuliert
+- Angepasste oder verworfene Vorschläge: Übernommen wurden nur die Gliederung, Rechtschreibung, Grammatik und Umformulierungen sowie die Korrekturen aus der Prüfung (Link, Trennung Integrations- und End-to-End-Test, #30 als geplant). Den Text und die Beispiele habe ich selbst geschrieben. Weitere Vorschläge habe ich nicht übernommen.
+
+### Validierung
+
+- Prüfung durch Tests, Logs, Pipeline, Review, Screenshot oder Quelle: Die drei Quellen-Links aufgerufen, Aussagen mit User_Stories.md, Applikation_Technologie.md, Issue #30 und dem Pflicht-Check-Workflow abgeglichen
+- Resultat der Prüfung: Der GitHub-Docs-Link war falsch, die Aussagen zu P2, #30, GitHub Actions in P3 und zum Pflicht-Check stimmen
+- Korrekturen nach der Prüfung: Link ersetzt, Absatz zum Integrationstest angepasst, neuer Absatz zum End-to-End-Test, altes End-to-End-Beispiel gestrichen
+
+### Eigenleistung
+
+- Was habe ich selbst entschieden? Text, Beispiele und Quellenauswahl. Die Gliederung habe ich mit Hilfe der KI gemacht.
+- Was kann ich in einem Code-Walkthrough, Pipeline-Walkthrough oder Fachgespräch erklären? Alle Themen meines Abschnitts: Unterschied zu traditionellem Testen, Rolle im Entwicklungszyklus, Testarten und Wirksamkeit, Bezug zu unserem Projekt
+
+### Reflexion
+
+- Wo hat KI geholfen? Beim Verstehen der Unterfragen und beim Abgleich mit dem Projekt
+- Wo war KI falsch, unvollständig oder zu allgemein? Ein Link war falsch und musste ersetzt werden.
+- Was habe ich durch den KI-Einsatz fachlich gelernt? Unterschied zu traditionellem Testen, Rolle im Entwicklungszyklus, Testarten und Wirksamkeit sowie der Bezug zu unserem Projekt
 
 ---
 
