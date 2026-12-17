@@ -6,7 +6,15 @@ Ein Dokument für alle. Pro Modultag sieht man auf einen Blick, wer wie lange wo
 
 - Pro Modultag gibt es einen Abschnitt. Wer am Tag zuerst einträgt, legt ihn an (neuster Tag oben).
 - Pro Person und Task eine Zeile, auf **15 Minuten genau**. Mehrere Tasks am selben Tag ergeben mehrere Zeilen.
-- Task = Issue-Nummer auf dem [Kanban Board](https://github.com/orgs/Fantastic-5-Band-und-Alben/projects/1). Ohne Issue: `Planung`, `Meeting`, `Fachgespräch`.
+- Task = Issue-Nummer auf dem [Kanban Board](https://github.com/orgs/Fantastic-5-Band-und-Alben/projects/1), z. B. `#58`. Ohne Issue der Auftrag, z. B. `D1` oder `T3`.
+- `Meeting` nur für Daily, Retro und Besprechungen. Arbeit an einem Auftrag ist nie `Meeting`. Sonst gibt es noch `Planung` und `Fachgespräch`.
+- Bei „Was“ konkret schreiben, was du gemacht hast, nicht nur „befasst mit“ oder „mitbesprochen“.
+- Beispiel:
+
+  | Wer   | Task    | Minuten | Was                                                     |
+  | ----- | ------- | ------- | ------------------------------------------------------- |
+  | Levin | Meeting | 30      | Daily 15 Min. und Retro 15 Min.                         |
+  | Levin | #58     | 105     | T3 Thema 3 fertig geschrieben und mit Projekt abgeglichen |
 - Pro Modultag kommen etwa **160–180 Minuten** pro Person zusammen.
 - Danach das Total in der Übersicht nachführen.
 

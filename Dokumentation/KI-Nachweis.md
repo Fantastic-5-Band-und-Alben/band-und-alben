@@ -8,6 +8,12 @@ Das ist die **einzige Datei** für unsere KI-Nutzung. Ein separates Prompt-Log g
 - Wenn mehrere Personen an einer Abgabe mit KI gearbeitet haben, ergänzt jede Person den Eintrag dieser Abgabe.
 - Ohne KI: In der Tabelle „Nein – keine KI verwendet“ eintragen. Der Verständnisnachweis im Fachgespräch gilt trotzdem.
 
+**Bevor du deinen Eintrag machst**
+
+1. Die [Vorlage ganz unten](#vorlage-offizielles-template-pro-abgabe-kopieren) kopieren, nicht den Eintrag über dir. Der kann selbst unvollständig sein.
+2. Alle Abschnitte ausfüllen: KI-Nachweis, KI-Nutzung, Validierung, Eigenleistung, Reflexion, Selbstprüfung ohne KI. Am häufigsten fehlen „Was kann ich … erklären?“ und „Wo war KI falsch …?“.
+3. Die Feldnamen nicht ändern, auch nicht durch die KI. Die Antworten schreibst du selbst, in deinen Worten.
+
 | Abgabe                    | KI verwendet? | Eintrag                                    |
 | ------------------------- | ------------- | ------------------------------------------ |
 | P1 Infrastruktur          | Ja            | [P1](#p1--projekt-setup-und-infrastruktur) |
