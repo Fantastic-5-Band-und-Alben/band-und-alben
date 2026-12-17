@@ -21,7 +21,7 @@ Die genauen Anforderungen stehen in den [User Stories](Dokumentation/User_Storie
 | Zeiterfassung | [`Dokumentation/Zeitlog.md`](Dokumentation/Zeitlog.md) – ein Dokument für alle, pro Tag ein Abschnitt |
 | Den Code | Ordner [`Code/`](Code/Readme.md) – `band-service` und `album-service` |
 | Termine und Abgaben | [Readme](Readme.md#termine-und-abgaben) |
-| Was wurde zuletzt gemacht? | [`CLAUDE.md`](CLAUDE.md) – Projektlog |
+| Was wurde zuletzt gemacht? | Gemergte [Pull Requests](https://github.com/Fantastic-5-Band-und-Alben/band-und-alben/pulls?q=is%3Apr+is%3Amerged), Abschnitt „Was wurde gemacht?“ |
 | KI-Nutzung dokumentieren | [`Dokumentation/KI-Nachweis.md`](Dokumentation/KI-Nachweis.md) – ein Eintrag pro Abgabe, offizielles Template |
 | Mein Lernjournal (freiwillig) | eigenes privates Repo `m324-lernjournal-Vorname` – Links im [Readme](Readme.md#andere-links) |
 
@@ -47,7 +47,7 @@ Wir arbeiten in **Sprints von einer Woche**. Jeden **Freitag** ist Sprint-Meetin
 5. **Review:** Jemand anderes schaut den PR an und merged ihn → Karte landet auf *Done*.
 6. **Pflicht in jedem Pull Request** – wird automatisch geprüft, sonst kein Merge:
    - **Zeit loggen** im [Zeitlog](Dokumentation/Zeitlog.md) beim richtigen Tag (pro Task, auf 15 Minuten genau, ca. 160–180 Min. pro Modultag)
-   - **Projektlog:** eine Zeile ins [`CLAUDE.md`](CLAUDE.md), was du gemacht hast
+   - **Was wurde gemacht?** Im Pull Request kurz beschreiben, was du gemacht hast
    - **KI:** Bei einer Abgabe (`Theorie/` oder `Code/`) den Eintrag im [KI-Nachweis](Dokumentation/KI-Nachweis.md) ergänzen – auch ohne KI („keine KI verwendet“)
 
 ## Wer macht was?
