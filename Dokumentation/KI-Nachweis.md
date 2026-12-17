@@ -266,20 +266,22 @@ _Ergänzung von Rana (Thema 2 und 7)_
 
 ### KI-Nutzung
 
-- Zusammenfassung des Prompts: Die erarbeiteten Inhalte auf Verständlichkeit, sprachliche Fehler und Vollständigkeit bezüglich der Aufgabenstellung überprüfen.
-- Zentrale Rückmeldung der KI: Hinweise auf ungenaue Formulierungen und Verbesserungspotenzial bei der Beantwortung der Unterfragen.
-- Übernommene Anregungen: Anpassungen am Satzbau, Verbesserung der Verständlichkeit und übersichtlichere Strukturierung einzelner Abschnitte.
+- Promptauszug oder Kurzfassung: "Gib mir Quellen an für Vor und Nachteile von CU und Semantic Versioning.
+- Wichtigste KI-Antwort: Hinweise zur Verbesserung der Verständlichkeit und zur Überprüfung fehlender Inhalte
 
 ### Validierung
 
-- Überprüfung der Ergebnisse: Die Rückmeldungen der KI mit den Anforderungen des Theorieauftrags verglichen und die vorgeschlagenen Änderungen nochmals durchgelesen.
-- Vorgenommene Anpassungen: Unklare Aussagen präzisiert und sprachliche Fehler korrigiert.
+- Prüfung durch Review: Die erarbeiteten Inhalte erneut überprüft und mit den vorgegebenen Anforderungen verglichen.
+- Korrekturen nach der Prüfung: Unklare Textstellen sprachlich überarbeitet und präzisiert.
+
+### Eigenleistung
+
+Was habe ich selbst entschieden? Was ich unter Thema 2 und 7 schreibe. Alle Texte habe ich selbst verfasst und KI lediglich zur Korrektur von Satzbau und Rechtschreibung verwendet.
 
 ### Reflexion
 
-- Welchen Mehrwert hatte die KI? Die KI hat mich dabei unterstützt, Unklarheiten zu erkennen und die Verständlichkeit meiner Dokumentation zu verbessern.
-- Was habe ich daraus gelernt? KI kann beim Gegenlesen hilfreich sein, ersetzt jedoch nicht die eigenständige Kontrolle der fachlichen Inhalte.
-- Was möchte ich beim nächsten Auftrag verbessern? Ich möchte die Bewertungskriterien bereits während der Bearbeitung regelmässig überprüfen, anstatt die Vollständigkeit erst am Ende zu kontrollieren.
+- Wo hat KI geholfen? Bei der Klärung der Aufgabenstellung und der Analyse unseres Repositorys.
+- Was habe ich durch den KI-Einsatz fachlich gelernt? Dass unsere Merge-Strategie nicht konsequent umgesetzt wird und festgelegte Regeln nur wirksam sind, wenn sie vom gesamten Team eingehalten werden.
 
 ---
 
