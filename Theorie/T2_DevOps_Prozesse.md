@@ -130,11 +130,11 @@ Ein MVP ist die erste, bewusst kleine Version eines Produkts. Es geht dabei weni
 - **Zweck:** Man testet eine Annahme mit wenig Aufwand, lernt schneller und verschwendet weniger Entwicklungszeit.
 - **Iterativ:** Ein MVP ist kein halbes Produkt, sondern ein Prozess, der sich wiederholt. Man veröffentlicht eine Basisversion, wertet das Feedback aus und verbessert in kleinen Schritten.
 
-Das passt gut zu DevOps. Über die Pipeline kommt der MVP schnell zu den Nutzern, Monitoring und Rückmeldungen zeigen, was funktioniert, und das Ergebnis fliesst in die nächste Runde. Wie genau das zu den einzelnen Phasen des DevOps Lifecycle passt, ist meine eigene Überlegung. Dafür brauche ich noch eine Quelle.
+Das passt gut zu DevOps. Über die Pipeline kommt der MVP schnell zu den Nutzern, Monitoring und Rückmeldungen zeigen, was funktioniert, und das Ergebnis fliesst in die nächste Runde. Wie genau das zu den einzelnen Phasen des DevOps Lifecycle passt, ist meine eigene Überlegung.
 
 ### MVP im Projekt Band und Alben
 
-- **Unser MVP:** Nur das Nötigste, zum Beispiel eine Band mit Namen anlegen und in einer Liste anzeigen. Alben, Suche und Design kommen später.
+- **Unser MVP:** Nur das Nötigste, zum Beispiel eine Band mit Namen anlegen und in einer Liste anzeigen. Die Alben kommen später.
 - **Was wir damit lernen:** Ob die Grundidee funktioniert, ob die Technik passt und ob das Team gut zusammenarbeitet, bevor wir viel Zeit in Details stecken.
 - **Feedbackschleife:** Wir deployen den MVP früh, holen Rückmeldungen vom Team und von der Lehrperson ein, bauen die nächste kleine Funktion und wiederholen das.
 

@@ -146,6 +146,13 @@ _Eintrag von Leon. Andere aus dem Team ergänzen, falls sie KI genutzt haben._
 - Zweck der Nutzung: Die selbst erstellte Dokumentation sprachlich und fachlich überprüfen und korrigieren lassen.
 - Eigener Startplan ohne KI: Die Lernziele selbstständig beantworten und in einer Markdown-Datei dokumentieren.
 
+**Leart**
+
+- Auftrag: T2 DevOps-Prozesse – Teil 4 MVP und Transfer auf unser Projekt, Ergänzungen in Teil 1 und 3
+- KI-Tool: Claude
+- Zweck der Nutzung: Als Tutor zum Verstehen und bei der Recherche zum SDLC, danach meinen Text sprachlich verfeinern
+- Eigener Startplan ohne KI: Quellen selbst suchen und vergleichen, den Text zuerst von Hand schreiben
+
 ### KI-Nutzung
 
 **Levin**
@@ -162,6 +169,13 @@ _Eintrag von Leon. Andere aus dem Team ergänzen, falls sie KI genutzt haben._
 - Übernommene Vorschläge: Sprachliche Korrekturen und verständlichere Formulierungen.
 - Angepasste oder verworfene Vorschläge: Die vorgeschlagene Vergleichstabelle wurde durch Stichpunkte ersetzt.
 
+**Leart**
+
+- Promptauszug oder Kurzfassung: SDLC und MVP erklären lassen, danach meinen von Hand geschriebenen Text gegenlesen lassen
+- Wichtigste KI-Antwort: Erklärungen zum SDLC und Hinweise auf unklare Formulierungen in meinem Text
+- Übernommene Vorschläge: Sprachliche Verbesserungen
+- Angepasste oder verworfene Vorschläge: Den Inhalt und meine Beispiele zum Projekt Band und Alben habe ich selbst behalten
+
 ### Validierung
 
 **Levin**
@@ -176,12 +190,23 @@ _Eintrag von Leon. Andere aus dem Team ergänzen, falls sie KI genutzt haben._
 - Resultat der Prüfung: Alle Lernziele werden in der Dokumentation behandelt.
 - Korrekturen nach der Prüfung: Einzelne Formulierungen angepasst und verständlicher gestaltet.
 
+**Leart**
+
+- Prüfung durch Tests, Logs, Pipeline, Review, Screenshot oder Quelle: Meinen Text mit den Quellen in T2 abgeglichen
+- Resultat der Prüfung: Die Inhalte zu SDLC und MVP stimmen mit den Quellen überein
+- Korrekturen nach der Prüfung: Formulierungen angepasst. Nach dem Review den Satz zur fehlenden Quelle angepasst (die Zuordnung zu den Phasen ist meine eigene Überlegung) und „Suche und Design“ beim MVP korrigiert, weil wir eine API ohne Frontend bauen
+
 ### Eigenleistung
 
 **Levin**
 
 - Was habe ich selbst entschieden? Eigenes Bild statt einer fremden Grafik, IBM als Quelle, wo das Bild im Text steht
 - Was kann ich in einem Code-Walkthrough, Pipeline-Walkthrough oder Fachgespräch erklären? Die acht Phasen des DevOps-Kreislaufs und warum er als liegende Acht gezeigt wird
+
+**Leart**
+
+- Was habe ich selbst entschieden? Welche Quellen ich nehme, den Text zu MVP und Transfer von Hand geschrieben und das MVP-Beispiel für Band und Alben (eine Band anlegen und anzeigen) selbst gewählt
+- Was kann ich in einem Code-Walkthrough, Pipeline-Walkthrough oder Fachgespräch erklären? Was ein MVP ist, warum es ein Prozess mit Feedbackschleifen ist, wie es in den DevOps Lifecycle passt und warum unser MVP nur aus dem Anlegen und Anzeigen einer Band besteht
 
 ### Reflexion
 
@@ -190,6 +215,12 @@ _Eintrag von Leon. Andere aus dem Team ergänzen, falls sie KI genutzt haben._
 - Wo hat KI geholfen? Beim Erstellen des Bildes
 - Wo war KI falsch, unvollständig oder zu allgemein? Die Pfeilrichtungen waren zuerst falsch
 - Was habe ich durch den KI-Einsatz fachlich gelernt? Die Phasen und ihre Reihenfolge im DevOps-Lifecycle, und dass man fremde Grafiken nicht einfach übernehmen darf
+
+**Leart**
+
+- Wo hat KI geholfen? Beim Verstehen des SDLC und beim Verbessern meiner Formulierungen
+- Wo war KI falsch, unvollständig oder zu allgemein? Die Erklärungen zum SDLC waren eher allgemein und hatten keinen Bezug zu unserem Projekt. Den Transfer auf Band und Alben habe ich selbst gemacht
+- Was habe ich durch den KI-Einsatz fachlich gelernt? Dass ein MVP kein halbes Produkt ist, sondern ein Prozess mit Feedbackschleifen. Und dass ich Quellen direkt beim Schreiben eintragen sollte und nicht erst später
 
 ---
 
