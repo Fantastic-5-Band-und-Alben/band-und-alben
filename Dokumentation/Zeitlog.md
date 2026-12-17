@@ -14,8 +14,8 @@ Ein Dokument für alle. Pro Modultag sieht man auf einen Blick, wer wie lange wo
 
 | Datum      | Leon    | Leart | Ajna | Levin | Rana |
 | ---------- | ------- | ----- | ---- | ----- | ---- |
-| 11.12.2026 | 240     |       |      |       |      |
-| 04.12.2026 | 250     | 165   | 200  |       | 145  |
+| 11.12.2026 | 240     |       |      |       | 190  |
+| 04.12.2026 | 250     | 165   | 200  |       | 155  |
 | 27.11.2026 | 165     | 165   | 165  | 165   | 165  |
 | 13.11.2026 | 150 + ? | 150   | 150  | 150   | 150  |
 
@@ -30,6 +30,8 @@ Zusammen gearbeitet: 15 Min. Daily, 9:00–11:30 und 13:00–14:00 Arbeit, 15 Mi
 | Leon | Meeting | 30      | Daily 15 Min. und Retro 15 Min.                                                                                                                                   |
 | Leon | D1      | 150     | D1 geprüft, Technologieentscheid mit Architektur und Risiken festgehalten, D3 ergänzt (Rollen, Austausch am Mittwoch, Weg einer Anforderung, FG1), PR #69, Review von PR #68 |
 | Leon | D2      | 60      | D2 erste Fassung: Branching-Strategie und Semantic Versioning, Zeitlog und KI-Nachweis                                                                           |
+| Rana  | Meeting         | 30      | Daily und Retro                                                                                            |
+| Rana  | Meeting         | 160     | Befassung mit D1 und D2 Semantic Versioning |
 
 ## 04.12.2026
 
@@ -46,7 +48,8 @@ Zusammen gearbeitet: 30 Min. lesen, 20 Min. Pause (nicht gezählt), 15 Min. Dail
 | Ajna  | T3              | 140     | T3: Auftrag lesen, Thema 1 (Continuous Integration) und Thema 9 (Artifact-Repository) bearbeiten und dokumentieren. |
 | Ajna  | Nacharbeiten T3 | 35      | Dokumentation vervollständigt, abgeglichen, KI-Nachweise ergänzt und Lernjournal geschrieben.                       |
 | Levin | Meeting         | 10      | (ausfüllen)                                                                                                         |
-| Rana  | Meeting         | 10      | (ausfüllen)                                                                                                         |
+| Rana  | Arbeit T3       | 140     | T3: Auftrag lesen, Thema 2 Vor- und Nachteile von CI und Thema 7 Semantic Versioning bearbeiten und                   dokumentieren.                                                                                                                                            |
+| Rana  | Meeting         | 15      | Daily und Retro                                                                                                     |
 | Leon  | #62             | 30      | Veralteten PR #31 aufgeräumt: API-Contract-Gerüst und User Stories übernommen, Merge-Strategie in D2                |
 
 ## 27.11.2026

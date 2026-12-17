@@ -256,6 +256,31 @@ _Ergänzung von Ajna (Thema 1 und 9)_
 - Wo hat KI geholfen? Bei der sprachlichen Korrektur und der Überprüfung der Vollständigkeit.
 - Was nehme ich für den nächsten Auftrag mit? Die Anforderungen weiterhin vor der Abgabe kontrollieren, damit keine wichtigen Punkte vergessen gehen.
 
+_Ergänzung von Rana (Thema 2 und 7)_
+
+### KI-Nachweis
+
+- Auftrag: T3 – Continuous Integration, Thema 2 (Vor- und Nachteile von CI) und Thema 7 (Semantic Versioning)
+- Verwendetes KI-Tool: ChatGPT
+- Verwendungszweck: Unterstützung beim Verständnis der theoretischen Inhalte, bei der Quellensuche sowie bei der sprachlichen Überarbeitung und Kontrolle der Dokumentation.
+
+### KI-Nutzung
+
+- Zusammenfassung des Prompts: Die erarbeiteten Inhalte auf Verständlichkeit, sprachliche Fehler und Vollständigkeit bezüglich der Aufgabenstellung überprüfen.
+- Zentrale Rückmeldung der KI: Hinweise auf ungenaue Formulierungen und Verbesserungspotenzial bei der Beantwortung der Unterfragen.
+- Übernommene Anregungen: Anpassungen am Satzbau, Verbesserung der Verständlichkeit und übersichtlichere Strukturierung einzelner Abschnitte.
+
+### Validierung
+
+- Überprüfung der Ergebnisse: Die Rückmeldungen der KI mit den Anforderungen des Theorieauftrags verglichen und die vorgeschlagenen Änderungen nochmals durchgelesen.
+- Vorgenommene Anpassungen: Unklare Aussagen präzisiert und sprachliche Fehler korrigiert.
+
+### Reflexion
+
+- Welchen Mehrwert hatte die KI? Die KI hat mich dabei unterstützt, Unklarheiten zu erkennen und die Verständlichkeit meiner Dokumentation zu verbessern.
+- Was habe ich daraus gelernt? KI kann beim Gegenlesen hilfreich sein, ersetzt jedoch nicht die eigenständige Kontrolle der fachlichen Inhalte.
+- Was möchte ich beim nächsten Auftrag verbessern? Ich möchte die Bewertungskriterien bereits während der Bearbeitung regelmässig überprüfen, anstatt die Vollständigkeit erst am Ende zu kontrollieren.
+
 ---
 
 ## D1–D3 – Dokumentation
