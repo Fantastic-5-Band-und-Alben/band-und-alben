@@ -23,12 +23,20 @@ Ein Dokument für alle. Pro Modultag sieht man auf einen Blick, wer wie lange wo
 
 | Datum      | Leon    | Leart | Ajna     | Levin | Rana |
 | ---------- | ------- | ----- | -------- | ----- | ---- |
+| 18.12.2026 | 140     |       |          |       |      |
 | 11.12.2026 | 240     | 180   | Abwesend | 180   | 190  |
 | 04.12.2026 | 250     | 165   | 200      | 165   | 155  |
 | 27.11.2026 | 165     | 165   | 165      | 165   | 165  |
 | 13.11.2026 | 150 + ? | 150   | 150      | 150   | 150  |
 
 ---
+
+## 18.12.2026
+
+| Wer  | Task     | Minuten | Was                                                                                                                                                              |
+| ---- | -------- | ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Leon | Meeting  | 30      | Daily 15 Min. und Retro 15 Min. |
+| Leon | #28, #16 | 110     | Gerüst Band-Service und US2 `GET /bands` in zwei Schritten erstellt, Code und Tests durchgeschaut, Teil 1 committet und gepusht, KI-Nachweis P2 |
 
 ## 11.12.2026
 

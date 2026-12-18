@@ -18,18 +18,35 @@ public class BandsServiceTests
 
     /// <summary>
     /// Die Bands kommen nach Name sortiert zurück, egal in welcher Reihenfolge sie gespeichert sind.
-    /// Erwartet: alphabetisch.
+    /// Erwartet: alphabetisch, gross/klein egal, „Ärzte“ bei A und nicht am Schluss.
     /// </summary>
     [Fact]
     public async Task GetAll_SortiertNachName()
     {
         _repository.Bands.Add(TestBands.MitName("Zebra"));
-        _repository.Bands.Add(TestBands.MitName("Abba"));
+        _repository.Bands.Add(TestBands.MitName("abba"));
+        _repository.Bands.Add(TestBands.MitName("Ärzte"));
         _repository.Bands.Add(TestBands.MitName("Metallica"));
 
         var result = await _service.GetAllAsync(CancellationToken.None);
 
-        Assert.Equal(["Abba", "Metallica", "Zebra"], result.Bands.Select(b => b.Name));
+        Assert.Equal(["abba", "Ärzte", "Metallica", "Zebra"], result.Bands.Select(b => b.Name));
+    }
+
+    /// <summary>
+    /// Gibt es Bands, stimmt die Anzahl und es kommt keine Meldung mit.
+    /// Erwartet: count 2, message null.
+    /// </summary>
+    [Fact]
+    public async Task GetAll_MitBands_GibtAnzahlUndKeineMeldung()
+    {
+        _repository.Bands.Add(TestBands.GhostDx());
+        _repository.Bands.Add(TestBands.TheOldOnes());
+
+        var result = await _service.GetAllAsync(CancellationToken.None);
+
+        Assert.Equal(2, result.Count);
+        Assert.Null(result.Message);
     }
 
     /// <summary>

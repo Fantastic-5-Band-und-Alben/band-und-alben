@@ -437,8 +437,10 @@ _Eintrag von Leon (18.12.2026)_
 
 ### Validierung
 
-- Prüfung durch Tests, Logs, Pipeline, Review, Screenshot oder Quelle: `dotnet test` lokal, erster Stand: 6 Tests grün
+- Prüfung durch Tests, Logs, Pipeline, Review, Screenshot oder Quelle: `dotnet test` lokal, erster Stand: 6 Tests grün, zweiter Stand: 11 Tests grün. Dazu den Service ohne laufende Datenbank gestartet und `GET /bands` aufgerufen.
 - Resultat der Prüfung: Alle Tests grün. Der erste Stand deckt nur den Normalfall ab. Die Fehlerfälle aus dem Contract (`503`, `500`) fehlen noch und kommen im zweiten Schritt.
+  Im zweiten Stand kam beim echten Start ohne Datenbank zuerst `500` statt `503`. EF Core packt den Fehler von Npgsql in eine `InvalidOperationException` ein, darum hat das Repository ihn nicht erkannt. Die Tests mit dem Mock waren trotzdem grün, weil der Mock den Fehler direkt wirft.
+- Korrekturen nach der Prüfung: Das Repository erkennt den Fehler jetzt auch, wenn er eingepackt ist. Dazu kam ein Test (`EfBandsRepositoryTests`), der auf einen Port ohne Datenbank zeigt. Ohne die Korrektur ist er rot, mit ihr grün. Danach gab der echte Start `503` mit `DATABASE_UNAVAILABLE`.
 
 
 ### Eigenleistung

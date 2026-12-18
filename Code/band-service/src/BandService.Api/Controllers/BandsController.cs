@@ -5,7 +5,7 @@ using Microsoft.AspNetCore.Mvc;
 namespace BandService.Api.Controllers;
 
 /// <summary>
-/// Die Endpoints unter /bands.
+/// Die Endpoints unter /bands. Fehler wie „Datenbank weg“ behandelt der ErrorHandler, nicht der Controller.
 /// </summary>
 [ApiController]
 [Route("bands")]
