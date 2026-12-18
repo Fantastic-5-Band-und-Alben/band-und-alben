@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BandService.Api/BandService.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/BandService.Tests/BandService.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -10,3 +10,10 @@ desktop.ini
 .env
 .env.*
 !.env.example
+
+# Build-Ausgaben .NET (Band-Service)
+bin/
+obj/
+TestResults/
+.vs/
+*.user
