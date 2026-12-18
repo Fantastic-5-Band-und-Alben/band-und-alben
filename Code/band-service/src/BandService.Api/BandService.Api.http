@@ -1,0 +1,7 @@
+# Zum Ausprobieren in Visual Studio oder VS Code (REST Client), wenn der Service läuft.
+
+@host = http://localhost:5000
+
+### US2: Alle Bands auslesen
+GET {{host}}/bands
+Accept: application/json

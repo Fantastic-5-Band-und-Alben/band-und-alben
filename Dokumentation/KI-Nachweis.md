@@ -21,7 +21,7 @@ Das ist die **einzige Datei** für unsere KI-Nutzung. Ein separates Prompt-Log g
 | T2 DevOps-Prozesse        | Ja            | [T2](#t2--devops-prozesse)                 |
 | T3 Continuous Integration | Ja            | [T3](#t3--continuous-integration)          |
 | D1–D3 Dokumentation       | Ja            | [D1–D3](#d1d3--dokumentation)              |
-| P2 Applikation v1         |               |                                            |
+| P2 Applikation v1         | Ja            | [P2](#p2--applikation-v1)                  |
 | P3 / P3b CI und Artefakte |               |                                            |
 | T4 Continuous Deployment  |               |                                            |
 | P4 Continuous Deployment  |               |                                            |
@@ -413,6 +413,62 @@ _Eintrag von Leon (11.12.2026)_
 - Wo hat KI geholfen? Beim Vergleichen mit den Anforderungen. Ohne den Abgleich hätte ich nicht gemerkt, dass in D3 das Feedback aus FG1 fehlt.
 - Wo war KI falsch, unvollständig oder zu allgemein? Die Beispielnummern in D2 (#80, `p2/16-bands-auslesen`) sind erfunden und nur zur Erklärung da.
 - Was habe ich durch den KI-Einsatz fachlich gelernt? Dass bei einem Monorepo der Name des Service in den Versions-Tag gehört, sonst weiss man nicht, zu welchem Service die Version gehört.
+
+---
+
+## P2 – Applikation v1
+
+_Eintrag von Leon (18.12.2026)_
+
+### KI-Nachweis
+
+- Auftrag: P2, #28 Projektgerüst Band-Service und #16 US2 Alle Bands auslesen (`GET /bands`)
+- KI-Tool: Claude Code
+- Zweck der Nutzung: Gerüst (Controller, Service, Repository mit Interface) zuerst grob, dann erweitert mit AI erweitert.
+
+
+### KI-Nutzung
+
+- Promptauszug oder Kurzfassung: Die P2-Anleitung (Teil Leon) an Claude Code gegeben: Gerüst und US2 nach dem API-Contract bauen.
+- Wichtigste KI-Antwort: Aufbau Controller → Service → Repository. Das Repository hat ein Interface, damit die Tests eine Variante im Speicher einsetzen können.
+- Übernommene Vorschläge: Aufbau Controller → Service → Repository, das Interface für das Repository mit einer Variante im Speicher für die Tests, das Passwort der Datenbank in den User Secrets statt in `appsettings.json`
+- Angepasste oder verworfene Vorschläge:
+  - Claude hat alles auf einmal gebaut. Ich wollte zuerst einen groben Stand anschauen und dann erweitern, darum ist es jetzt in zwei Schritten.
+
+### Validierung
+
+- Prüfung durch Tests, Logs, Pipeline, Review, Screenshot oder Quelle: `dotnet test` lokal, erster Stand: 6 Tests grün, zweiter Stand: 11 Tests grün. Dazu den Service ohne laufende Datenbank gestartet und `GET /bands` aufgerufen.
+- Resultat der Prüfung: Alle Tests grün. Der erste Stand deckt nur den Normalfall ab. Die Fehlerfälle aus dem Contract (`503`, `500`) fehlen noch und kommen im zweiten Schritt.
+  Im zweiten Stand kam beim echten Start ohne Datenbank zuerst `500` statt `503`. EF Core packt den Fehler von Npgsql in eine `InvalidOperationException` ein, darum hat das Repository ihn nicht erkannt. Die Tests mit dem Mock waren trotzdem grün, weil der Mock den Fehler direkt wirft.
+- Korrekturen nach der Prüfung: Das Repository erkennt den Fehler jetzt auch, wenn er eingepackt ist. Dazu kam ein Test (`EfBandsRepositoryTests`), der auf einen Port ohne Datenbank zeigt. Ohne die Korrektur ist er rot, mit ihr grün. Danach gab der echte Start `503` mit `DATABASE_UNAVAILABLE`.
+
+
+### Eigenleistung
+
+- Was habe ich selbst entschieden?
+  - Wie die P2-Arbeit im Team aufgeteilt wird: wer welchen Task macht und dass die Gerüste zuerst kommen
+  - C# für den Band-Service (im Team entschieden) und dass der API-Contract die Grundlage für den Code ist
+  - Dass Claude nur lokal arbeitet und ich alles anschaue und selbst committe
+  - Dass wir in zwei Schritten arbeiten: zuerst grob, dann erweitern und verbessern
+  - Dass der Hinweis auf die KI nur im KI-Nachweis steht und nicht in jeder Datei
+- Was kann ich in einem Code-Walkthrough, Pipeline-Walkthrough oder Fachgespräch erklären?
+  - Wie eine Anfrage an `GET /bands` durch Controller, Service und Repository läuft
+  - Warum das Repository ein Interface hat: So können die Tests eine Variante im Speicher einsetzen und brauchen keine Datenbank
+  - Wie der Status `aktiv` oder `aufgelöst` aus `dissolvedOn` berechnet wird und warum er nicht gespeichert wird
+  - Warum das Passwort in den User Secrets steht und nicht im Repo
+  - Wie `WebApplicationFactory` den Service im Test startet und dabei das Repository austauscht
+
+### Reflexion
+
+• Wo hat KI geholfen? Claude Code hat mir schnell das Grundgerüst (Controller, Service, Repository) gebaut. Praktisch waren auch das Interface fürs Repository und die User Secrets fürs Passwort, das hat mir viel Tipparbeit gespart.
+• Wo war KI falsch, unvollständig oder zu allgemein? Sie hat am Anfang direkt alles auf einmal gebaut, was mir zu unübersichtlich war. Zudem fehlten die Fehlerfälle (503, 500) aus dem Contract, es war nur der Normalfall drin.
+• Was habe ich durch den KI-Einsatz fachlich gelernt? Wie man mit WebApplicationFactory und einem Interface im Test die Datenbank durch eine Variante im Speicher ersetzt. Und warum man den Status besser aus dissolvedOn berechnet, statt ihn fix zu speichern.
+
+### Selbstprüfung ohne KI
+
+• Welchen Zusammenhang habe ich nach dem Schliessen des Chats selbst erklärt oder auf einen veränderten Fall angewendet? Ich habe im Team erklärt, wie ein GET-Request durch Controller, Service und Repository läuft. Die Berechnung vom Status habe ich danach selbst auf foundedOn übertragen, um das Datum beim Auslesen zu prüfen.
+• Was gelang bereits, und wobei brauchte ich noch Unterstützung? Den Code nachvollziehen, die Arbeit in zwei Schritte aufteilen und mit dotnet test prüfen klappte gut. Bei der Einrichtung von WebApplicationFactory für den Austausch im Test brauchte ich noch Hilfe.
+• Was übe ich als Nächstes? Im zweiten Schritt die fehlenden Fehlerfälle (503 und 500) und die Tests dazu selbst ohne KI umsetzen.
 
 ---
 
