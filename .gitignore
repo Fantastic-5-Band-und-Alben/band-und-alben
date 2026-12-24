@@ -10,3 +10,11 @@ desktop.ini
 .env
 .env.*
 !.env.example
+
+# Node.js / TypeScript
+node_modules/
+dist/
+coverage/
+
+# Prisma erzeugt diesen Client lokal
+Code/album-service/src/generated/prisma/
