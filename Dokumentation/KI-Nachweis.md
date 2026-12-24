@@ -21,7 +21,7 @@ Das ist die **einzige Datei** für unsere KI-Nutzung. Ein separates Prompt-Log g
 | T2 DevOps-Prozesse        | Ja            | [T2](#t2--devops-prozesse)                 |
 | T3 Continuous Integration | Ja            | [T3](#t3--continuous-integration)          |
 | D1–D3 Dokumentation       | Ja            | [D1–D3](#d1d3--dokumentation)              |
-| P2 Applikation v1         |               |                                            |
+| P2 Applikation v1         | Ja            | [P2](#p2--applikation-v1)                  |
 | P3 / P3b CI und Artefakte |               |                                            |
 | T4 Continuous Deployment  |               |                                            |
 | P4 Continuous Deployment  |               |                                            |
@@ -413,6 +413,44 @@ _Eintrag von Leon (11.12.2026)_
 - Wo hat KI geholfen? Beim Vergleichen mit den Anforderungen. Ohne den Abgleich hätte ich nicht gemerkt, dass in D3 das Feedback aus FG1 fehlt.
 - Wo war KI falsch, unvollständig oder zu allgemein? Die Beispielnummern in D2 (#80, `p2/16-bands-auslesen`) sind erfunden und nur zur Erklärung da.
 - Was habe ich durch den KI-Einsatz fachlich gelernt? Dass bei einem Monorepo der Name des Service in den Versions-Tag gehört, sonst weiss man nicht, zu welchem Service die Version gehört.
+
+---
+
+## P2 – Applikation v1
+
+_Eintrag von Ajna für #29 Projektgerüst Album-Service_
+
+### KI-Nachweis
+
+- Auftrag: Projektgerüst für den Album-Service mit Node.js, TypeScript, Express, Prisma, Vitest und Supertest erstellen.
+- KI-Tool: Codex
+- Zweck der Nutzung: Unterstützung beim Einrichten von Node.js mit TypeScript und Express sowie beim Kennenlernen und Vorbereiten von Prisma.
+- Eigener Startplan ohne KI: Ich habe den Aufbau des Album-Service selbst geplant und die Ordner für Routes, Services, Repository und Model erstellt. Danach wollte ich herausfinden, welche Pakete und Konfigurationen für TypeScript, Express, Prisma und die Tests notwendig sind.
+
+### KI-Nutzung
+
+- Promptauszug oder Kurzfassung: Wie kann ich ein Projektgerüst mit Node.js, TypeScript und Express erstellen, Prisma einrichten und Tests mit Vitest und Supertest vorbereiten?
+- Wichtigste KI-Antwort: Die KI erklärte mir, welche npm-Pakete, Skripte und Konfigurationsdateien benötigt werden. Sie half ausserdem bei der TypeScript-Konfiguration, dem Prisma-Grundgerüst, dem Docker-Compose-File für PostgreSQL und einem einfachen Health-Test.
+- Übernommene Vorschläge: Teile von TypeScript-Konfiguration, npm-Skripte. Vollständig Health-Route und Prisma-Grundkonfiguration.
+
+### Validierung
+
+- Prüfung: Ich habe den TypeScript-Build ausgeführt, den Service lokal gestartet, den Health-Endpoint im Browser aufgerufen, den Beispieltest ausgeführt und die Docker-Compose-Konfiguration geprüft.
+- Resultat der Prüfung: npm start startet den Service auf Port 3000. /health liefert den Status ok. npm test führt den Beispieltest erfolgreich aus. Der TypeScript-Build und die Compose-Konfiguration sind gültig.
+
+### Eigenleistung
+
+- Was habe ich selbst entschieden? Ich habe die grundlegende Ordnerstruktur selbst erstellt und entschieden, dass mein Task nur das technische Gerüst enthalten soll. Deshalb habe ich die spätere Album-Logik nicht umgesetzt und Model, Repository und Band-Client nur als kommentierte Platzhalter vorbereitet.
+
+### Reflexion
+
+- Wo hat KI geholfen? Die KI half mir beim Einrichten und Verbinden der für mich teilweise neuen Werkzeuge Node.js, TypeScript, Express und Prisma. Besonders hilfreich waren die Erklärungen zur TypeScript-Konfiguration, zu den npm-Skripten und zur Testeinrichtung.
+- Was habe ich durch den KI-Einsatz fachlich gelernt? Ich habe gelernt, wie eine TypeScript-Anwendung mit Express aufgebaut und gestartet wird, wie Prisma als Verbindungsschicht zu PostgreSQL vorbereitet wird und wie ein API-Endpoint mit Vitest und Supertest isoliert getestet werden kann.
+
+### Selbstprüfung ohne KI
+
+- Welchen Zusammenhang habe ich nach dem Schliessen des Chats selbst erklärt oder auf einen veränderten Fall angewendet? Ich habe selbst nachvollzogen, welche Aufgaben zu meinem Projektgerüst gehören und welche erst von Rana und Levin umgesetzt werden.
+- Was gelang bereits, und wobei brauchte ich noch Unterstützung? Die Ordnerstruktur und die Abgrenzung meines Tasks gelangen mir selbst. Unterstützung benötigte ich bei der Einrichtung von TypeScript, Express, Prisma und den npm-Skripten.
 
 ---
 
